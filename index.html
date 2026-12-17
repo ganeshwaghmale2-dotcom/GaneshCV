@@ -1,1489 +1,1167 @@
-<html lang="en"><!--<< Header Area >>-->
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-   <!--<< Required meta tags >>-->
-   <meta charset="UTF-8">
-   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <!--<< Title >>-->
-   <title>Ganesh Waghmale</title>
-   <!--<< Favcion >>-->
-   <link rel="shortcut icon" href="assets/img/logo/favicon.png">
-   <!--<< Bootstrap min.css >>-->
-   <link rel="stylesheet" href="assets/css/bootstrap.min.css">
-   <!--<< Aos animation css >>-->
-   <link rel="stylesheet" href="assets/css/aos.css">
-   <!--<< Swiper CSS >>-->
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-   <!--<< Bootstrap Icons >>-->
-   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-   <!--<< Main.css >>-->
-   <link rel="stylesheet" href="assets/css/main.css?v=2">
-   <style>
-      .sponsor__slide {
-         height: 80px !important;
-      }
-   </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23111827'/><text x='50' y='68' font-family='sans-serif' font-size='56' font-weight='800' fill='%23FFFFFF' text-anchor='middle'>G</text></svg>" />
+
+  <!-- Primary SEO Meta Tags -->
+  <title>Ganesh Waghmale | UI/UX Designer &amp; Product Designer</title>
+  <meta name="title" content="Ganesh Waghmale | UI/UX Designer &amp; Product Designer" />
+  <meta name="description" content="Explore the portfolio of Ganesh Waghmale, a UI/UX Designer specializing in user-centered digital products, mobile app experiences, fintech, mobility, UX research, and interaction design." />
+  <meta name="keywords" content="Ganesh Waghmale, UI/UX Designer, Product Designer, Interaction Design, Mobile App Design, User Experience, Figma, Jio EV, Healthpole, Portfolio" />
+  <meta name="author" content="Ganesh Waghmale" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ganesh Waghmale | UI/UX Designer &amp; Product Designer" />
+  <meta property="og:description" content="Explore the portfolio of Ganesh Waghmale, a UI/UX Designer with 4+ years of experience crafting user-centered digital products for web and mobile." />
+  <meta property="og:image" content="/assets/hero_product_preview-FK5DuFmr.webp" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ganesh Waghmale | UI/UX Designer &amp; Product Designer" />
+  <meta name="twitter:description" content="Explore the portfolio of Ganesh Waghmale, a UI/UX Designer with 4+ years of experience crafting user-centered digital products for web and mobile." />
+  <meta name="twitter:image" content="/assets/hero_product_preview-FK5DuFmr.webp" />
+
+  <!-- Google Fonts: Inter & Manrope -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" crossorigin href="/assets/index-BG3IB8a1.css">
 </head>
+<body>
 
-<!--<< Body Area >>-->
+  <!-- ========================================================================
+       SECTION 01: TOP NAVIGATION
+       ======================================================================== -->
+  <header class="navbar" id="top-nav">
+    <div class="container nav-container">
+      <!-- Brand Identity -->
+      <a href="#home" class="nav-brand" data-scroll-target="home" aria-label="Ganesh Waghmale Portfolio Home">
+        <img src="/assets/G_Logo-Cgd1tlWj.svg" alt="Ganesh Waghmale" class="brand-logo" width="140" height="40" />
+      </a>
 
-<body data-aos-easing="ease-in-out" data-aos-duration="400" data-aos-delay="0" class="">
+      <!-- Desktop Navigation Links -->
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="assets/Ganesh_Waghmale_Resume.pdf" target="_blank" rel="noopener noreferrer" class="nav-link">Resume</a>
+        <a href="https://www.linkedin.com/in/ganesh-waghmale" target="_blank" rel="noopener noreferrer" class="nav-link">LinkedIn</a>
+        <a href="#case-studies" class="nav-link" data-scroll-target="case-studies">Case Study</a>
+      </nav>
 
-   <!--<< Preloader >>-->
-   <!-- <div class="preloader__Dixon" style="display: none;">
-      <div class="box text-center">
-         <span class="fz-30 mati fw-600 text-uppercase">
-            Disum
-         </span>
+      <!-- Desktop Right CTA & Mobile Toggle -->
+      <div class="nav-actions">
+        <button type="button" class="btn-primary nav-desktop-cta" data-open-dialog="connect-modal">
+          <span>Let's Connect</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </button>
+
+        <button type="button" id="mobile-menu-toggle" class="mobile-menu-btn" aria-label="Open Menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg id="mobile-menu-icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          <svg id="mobile-menu-icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" hidden aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
       </div>
-   </div> -->
-   <!--<< Preloader >>-->
+    </div>
 
+    <!-- Mobile Drawer Menu -->
+    <nav class="mobile-drawer" id="mobile-drawer" aria-label="Mobile Navigation">
+      <a href="assets/Ganesh_Waghmale_Resume.pdf" target="_blank" rel="noopener noreferrer" class="nav-link">Resume</a>
+      <a href="https://www.linkedin.com/in/ganesh-waghmale" target="_blank" rel="noopener noreferrer" class="nav-link">LinkedIn</a>
+      <a href="#case-studies" class="nav-link" data-scroll-target="case-studies">Case Study</a>
+      <div class="mobile-drawer-cta">
+        <button type="button" class="btn-primary" style="width: 100%;" data-open-dialog="connect-modal">
+          <span>Let's Connect</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
 
-
-   <!--<< banner >>-->
-   <section class="banner-section mb-common" id="bn">
-      <div class="banner-herowrapper">
-         <div class="header-section-unique mobile-menu animated slideInUp">
-            <div class="header-wrapper">
-               <div class="main__logo">
-                  <a href="index.html" class="logo">
-                     <img src="assets/img/logo/logo.png" alt="logo">
-                  </a>
-               </div>
-               <ul class="main-menu d-grid">
-                  <li class="menu-border"></li>
-                  <li>
-                     <a href="index.html">
-                        Home
-                     </a>
-                  </li>
-                  <li class="menu-border"></li>
-                  <li class="">
-                     <a href="#about">
-                        About me
-                     </a>
-                  </li>
-                  <li class="menu-border"></li>
-                  <li class="open">
-                     <a href="#reprot">
-                        Resume
-                     </a>
-                  </li>
-                  <li class="menu-border"></li>
-                  <li class="d-none">
-                     <a href="#skill">
-                        Stack
-                     </a>
-                  </li>
-                  <li class="d-none">
-                     <a href="#serv">
-                        Services
-                     </a>
-                  </li>
-                  <li>
-                     <a href="#ports">
-                        Portfolio
-                     </a>
-                  </li>
-                  <li class="menu-border"></li>
-                  <li class="d-none">
-                     <a href="#testi">
-                        Client
-                     </a>
-                  </li>
-                  <li class="d-none">
-                     <a href="#blogs">
-                        Insight
-                     </a>
-                  </li>
-                  <li>
-                     <a href="#conts">
-                        Contact Us
-                     </a>
-                  </li>
-                  <li class="menu-border"></li>
-               </ul>
-               <div class="custom-toggle-bar">
-                  <div class="header-bar d-lg-none">
-                     <span></span>
-                     <span></span>
-                     <span></span>
-                  </div>
-               </div>
-            </div>
-         </div>
-         <div class="banner-middle cmn-shadow">
-            <span class="ab-btn cmn-shadow round100">
-               Available for work
+  <main>
+    <!-- ========================================================================
+         SECTION 02: HERO SECTION
+         ======================================================================== -->
+    <section class="hero-section" id="home">
+      <div class="container hero-banner-content">
+        <h1 class="hero-headline">
+          <span class="hero-line">
+            <span class="hero-headline-muted">I turn</span>
+            <span class="hero-headline-strong">complex ideas</span>
+            <span class="hero-headline-muted">into</span>
+          </span>
+          <span class="hero-line">
+            <span class="hero-headline-strong">intuitive,</span>
+            <span class="hero-inline-collage" aria-hidden="true">
+              <span class="hero-collage-grid">
+                <img src="/assets/case_study_smarter_finance-D1qOFGXv.webp" alt="" width="64" height="44" decoding="async" />
+                <img src="/assets/hero_product_preview-FK5DuFmr.webp" alt="" width="64" height="44" decoding="async" />
+                <img src="/assets/case_study_jio_ev-x_v_yJOS.webp" alt="" width="64" height="44" decoding="async" />
+                <img src="/assets/case_study_kyc_loans-C28ug5G_.webp" alt="" width="64" height="44" decoding="async" />
+              </span>
             </span>
-            <span class="fz-20 fw-500 white dixon">
-               Hi, I’m Ganesh Waghmale,
-            </span>
-            <h1 class="white">
-               UI/UX Designer
-               Based in Pune
-            </h1>
-            <div class="half-content">
-               <div class="half-arros">
-                  <img src="assets/img/blog/half-arrow.png" alt="img">
-               </div>
-               <p class="pra-clr">
-                  UI/UX Designer with 4+ years of experience in product,
-                  web, and branding. I design clean, user-focused digital
-                  experiences.
+            <span class="hero-headline-strong">meaningful</span>
+            <span class="hero-headline-muted">digital</span>
+          </span>
+          <span class="hero-line">
+            <span class="hero-headline-strong">experiences</span>
+            <span class="hero-headline-muted">that</span>
+            <span class="hero-headline-accent">inspire action.</span>
+          </span>
+        </h1>
 
-               </p>
+        <div class="hero-cursors-band" aria-hidden="true">
+          <div class="hero-cursor-tag hero-cursor-blue">
+            <svg class="cursor-pointer cursor-pointer-tl" width="12" height="12" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.5 1.5L12.5 5.5L7.5 7.5L5.5 12.5L1.5 1.5Z" fill="#3B82F6"/></svg>
+            <span>Research</span>
+          </div>
+
+          <div class="hero-cursor-tag hero-cursor-rose">
+            <svg class="cursor-pointer cursor-pointer-tr" width="12" height="12" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12.5 1.5L1.5 5.5L6.5 7.5L8.5 12.5L12.5 1.5Z" fill="#DF486B"/></svg>
+            <span>Prototyping</span>
+          </div>
+
+          <div class="hero-cursor-tag hero-cursor-amber">
+            <svg class="cursor-pointer cursor-pointer-tr" width="12" height="12" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12.5 1.5L1.5 5.5L6.5 7.5L8.5 12.5L12.5 1.5Z" fill="#EEA024"/></svg>
+            <span>Ganesh</span>
+            <svg class="cursor-spark" width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="8" cy="8" r="2.5" fill="#EEA024" />
+              <path d="M8 1.5V3.5M8 12.5V14.5M1.5 8H3.5M12.5 8H14.5M3.4 3.4L4.8 4.8M11.2 11.2L12.6 12.6M12.6 3.4L11.2 4.8M4.8 11.2L3.4 12.6" stroke="#EEA024" stroke-width="1.4" stroke-linecap="round" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         SECTION 03: ABOUT ME
+         ======================================================================== -->
+    <section class="section about-section section-border-bottom" id="about">
+      <div class="container">
+        <span class="about-kicker">About Me</span>
+
+        <div class="about-editorial-grid">
+          <h2 class="about-manifesto">
+            <span class="about-manifesto-line">IT’S ABOUT UNDERSTANDING</span>
+            <span class="about-manifesto-line">PEOPLE, SOLVING PROBLEMS,</span>
+            <span class="about-manifesto-line">AND CREATING MEANINGFUL</span>
+            <span class="about-manifesto-line">CONNECTIONS.</span>
+          </h2>
+
+          <div class="about-editorial-copy">
+            <p>
+              I’m a Senior UX Designer with 5+ years of experience crafting user-centered web and mobile experiences across healthcare and SaaS products. Led UX for a mobile app with 100K+ downloads, improving task efficiency by 20–30%. Skilled in user research, interaction design, wireframing, prototyping, design systems, and WCAG-compliant responsive design.
+            </p>
+            <p>
+              Passionate about simplifying complex problems, collaborating with cross-functional teams, and leveraging AI tools like Figma AI, Claude, and ChatGPT to create impactful digital experiences.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         SECTION 04: CASE STUDY
+         ======================================================================== -->
+    <section class="section section-border-bottom" id="case-studies">
+      <div class="container">
+        <div class="case-study-header">
+          <h2 class="case-study-heading">Case Study</h2>
+        </div>
+
+        <!-- 2-Column Bento Showcase Grid -->
+        <div class="case-studies-grid">
+          <!-- Project 01: EV Charging Experience -->
+          <article class="project-card bento-card-tint" data-case-study-card="jio-ev">
+            <div class="bento-card-top">
+              <div class="bento-card-copy">
+                <h3 class="project-title">EV Charging Experience</h3>
+                <p class="project-desc">
+                  A smart mobile experience to locate nearby chargers, check live availability, and book seamlessly.
+                </p>
+              </div>
+              <button type="button" class="bento-explore-btn" data-case-study="jio-ev" aria-label="Explore EV Charging Experience case study">
+                Explore
+              </button>
             </div>
-            <div class="banner-counter">
-               <div class="counter-bitem">
-                  <span class="stor-tilecount">
-                     4
-                  </span>
-                  <span class="pra-clr">
-                     Years of
-                     <span class="d-block">
-                        Experience
-                     </span>
-                  </span>
-               </div>
-               <div class="counter-bitem">
-                  <span class="stor-tilecount">
-                     20+
-                  </span>
-                  <span class="pra-clr">
-                     Projects
-                     <span class="d-block">
-                        Delivered
-                     </span>
-                  </span>
-               </div>
-               <div class="counter-bitem">
-                  <span class="stor-tilecount">
-                     300+
-                  </span>
-                  <span class="pra-clr">
-                     Screens
-                     <span class="d-block">
-                        Designed
-                     </span>
-                  </span>
-               </div>
+            <div class="bento-card-media">
+              <div class="project-thumb-wrapper">
+                <img
+                  src="/assets/case_study_jio_ev-x_v_yJOS.webp"
+                  alt="EV Charging Experience UI preview"
+                  class="project-thumb"
+                  width="640"
+                  height="400"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
             </div>
-         </div>
-         <div class="hero-right-wrap cmn-shadow">
-            <div class="prof-head d-flex align-items-center justify-content-center">
-               <span class="fz-20 fw-500 white">
-                  Profile:
-               </span>
+          </article>
+
+          <!-- Project 02: UX Research Pet Adoption -->
+          <article class="project-card bento-card-light" data-case-study-card="pet-adoption">
+            <div class="bento-card-top">
+              <div class="bento-card-copy">
+                <h3 class="project-title">UX Research Pet Adoption</h3>
+                <p class="project-desc">
+                  Research-driven matching flows connecting adopters with compatible pets and transparent shelter records.
+                </p>
+              </div>
+              <button type="button" class="bento-explore-btn" data-case-study="pet-adoption" aria-label="Explore UX Research Pet Adoption case study">
+                Explore
+              </button>
             </div>
-            <div class="profile-img d-block">
-               <img src="assets/img/banner/banner-profile.png" alt="img" class="round10">
+            <div class="bento-card-media">
+              <div class="project-thumb-wrapper">
+                <img
+                  src="/assets/case_study_pet_adoption-i6ggaLkB.webp"
+                  alt="UX Research Pet Adoption preview"
+                  class="project-thumb"
+                  width="640"
+                  height="400"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
             </div>
-            <span class="fz-20 d-block text-center fw-500 white">
-               ganesh.waghmale2@gmail.com
-               <span class="d-block">
-                  Based in Pune,
-               </span>
-            </span>
-            <ul class="right-social-com d-flex cmn-social gap-xxl-3 gap-2 justify-content-center">
-               <li>
-                  <a href="https://dribbble.com/Ganesh_Waghmale">
-                     <i class="bi bi-dribbble"></i>
-                  </a>
-               </li>
-               <li>
-                  <a href="https://www.behance.net/ganeshwaghmale">
-                     <i class="bi bi-behance"></i>
-                  </a>
-               </li>
-               <li>
-                  <a href="#">
-                     <i class="bi bi-globe"></i>
-                  </a>
-               </li>
+          </article>
+
+          <!-- Project 03: Streamlining KYC for Faster Loan Disbursement -->
+          <article class="project-card bento-card-light" data-case-study-card="kyc-loans">
+            <div class="bento-card-top">
+              <div class="bento-card-copy">
+                <h3 class="project-title">Streamlining KYC for Faster Loan Disbursement</h3>
+                <p class="project-desc">
+                  A guided 3-step verification journey that minimizes friction and boosts borrower completion.
+                </p>
+              </div>
+              <button type="button" class="bento-explore-btn" data-case-study="kyc-loans" aria-label="Explore Streamlining KYC for Faster Loan Disbursement case study">
+                Explore
+              </button>
+            </div>
+            <div class="bento-card-media">
+              <div class="project-thumb-wrapper">
+                <img
+                  src="/assets/case_study_kyc_loans-C28ug5G_.webp"
+                  alt="Streamlining KYC for Faster Loan Disbursement UI preview"
+                  class="project-thumb"
+                  width="640"
+                  height="400"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 04: Finance App UX Audit -->
+          <article class="project-card bento-card-tint" data-case-study-card="jio-finance">
+            <div class="bento-card-top">
+              <div class="bento-card-copy">
+                <h3 class="project-title">Finance App UX Audit</h3>
+                <p class="project-desc">
+                  Heuristic evaluation and portfolio redesign resolving friction across key investment journeys.
+                </p>
+              </div>
+              <button type="button" class="bento-explore-btn" data-case-study="jio-finance" aria-label="Explore Finance App UX Audit case study">
+                Explore
+              </button>
+            </div>
+            <div class="bento-card-media">
+              <div class="project-thumb-wrapper">
+                <img
+                  src="/assets/case_study_jio_finance-oe4QKhFg.webp"
+                  alt="Finance App UX Audit dashboard preview"
+                  class="project-thumb"
+                  width="640"
+                  height="400"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 05: Smarter Finance, Better Future -->
+          <article class="project-card bento-card-tint" data-case-study-card="smarter-finance">
+            <div class="bento-card-top">
+              <div class="bento-card-copy">
+                <h3 class="project-title">Smarter Finance, Better Future</h3>
+                <p class="project-desc">
+                  An AI-powered fintech platform simplifying automated savings and personal wealth growth.
+                </p>
+              </div>
+              <button type="button" class="bento-explore-btn" data-case-study="smarter-finance" aria-label="Explore Smarter Finance, Better Future website case study">
+                Explore
+              </button>
+            </div>
+            <div class="bento-card-media">
+              <div class="project-thumb-wrapper">
+                <img
+                  src="/assets/case_study_smarter_finance-D1qOFGXv.webp"
+                  alt="Smarter Finance, Better Future website preview"
+                  class="project-thumb"
+                  width="640"
+                  height="400"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 06: Healthpole App -->
+          <article class="project-card bento-card-light" data-case-study-card="healthpole">
+            <div class="bento-card-top">
+              <div class="bento-card-copy">
+                <h3 class="project-title">Healthpole App</h3>
+                <p class="project-desc">
+                  An accessible healthcare companion unifying doctor bookings, telehealth, and vitals tracking.
+                </p>
+              </div>
+              <button type="button" class="bento-explore-btn" data-case-study="healthpole" aria-label="Explore Healthpole App case study">
+                Explore
+              </button>
+            </div>
+            <div class="bento-card-media">
+              <div class="project-thumb-wrapper">
+                <img
+                  src="/assets/case_study_healthpole-DuPUdcwk.webp"
+                  alt="Healthpole App mobile preview"
+                  class="project-thumb"
+                  width="640"
+                  height="400"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         SECTION 05: MY UX APPROACH / DESIGN PROCESS
+         ======================================================================== -->
+    <section class="section process-section section-border-bottom" id="process">
+      <div class="container">
+        <div class="approach-hero">
+          <h2 class="approach-kicker">MY UX APPROACH</h2>
+
+          <div class="approach-tangle-wrap" aria-hidden="true">
+            <svg class="approach-tangle-svg" width="150" height="560" viewBox="0 0 150 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M74 0 C72 75 71 155 75 228 C79 216 98 216 102 234 C106 252 82 266 62 254 C42 242 46 214 70 214 C94 214 112 236 100 260 C88 284 50 282 48 258 C46 234 74 224 88 242 C102 260 90 294 62 288 C34 282 38 250 64 244 C90 238 120 256 110 282 C100 308 64 304 58 278 C52 252 80 236 94 256 C108 276 88 306 72 304 C78 386 79 472 76 560"
+                stroke="#111827"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+
+          <p class="approach-subtitle">
+            <strong class="hero-sub-strong">Solving Problems</strong> Through Design
+          </p>
+          <h3 class="approach-headline">
+            <span class="hero-headline-strong">A five-step approach</span>
+            <span class="hero-headline-muted">to meaningful user experiences</span>
+          </h3>
+        </div>
+
+        <!-- 5-Step Architectural Process Columns -->
+        <div class="process-columns">
+          <!-- Step 01: Understand -->
+          <div class="process-col">
+            <div class="process-illustration" aria-hidden="true">
+              <svg width="168" height="142" viewBox="0 0 210 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="iso-dots-1" width="5" height="5" patternUnits="userSpaceOnUse">
+                    <circle cx="1.5" cy="1.5" r="0.7" fill="#CBD5E1" />
+                  </pattern>
+                </defs>
+                <polygon points="56,144 108,114 152,139 100,169" fill="#F1F5F9" />
+                <polygon points="82,36 146,72 146,126 82,90" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="146,72 158,65 158,119 146,126" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="82,36 94,29 158,65 146,72" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="48,54 114,91 114,142 48,105" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="48,54 114,91 114,142 48,105" fill="url(#iso-dots-1)" />
+                <polygon points="114,91 128,83 128,134 114,142" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="48,54 62,46 128,83 114,91" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="94,18 110,9 126,18 110,27" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="94,18 110,27 110,41 94,32" fill="url(#iso-dots-1)" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="110,27 126,18 126,32 110,41" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <h3 class="process-step-title">01. Understand</h3>
+            <p class="process-step-desc">
+              Understand the business context, user needs, and project requirements through interviews, heuristic reviews, and competitive benchmarking.
+            </p>
+          </div>
+
+          <!-- Step 02: Define -->
+          <div class="process-col">
+            <div class="process-illustration" aria-hidden="true">
+              <svg width="168" height="142" viewBox="0 0 210 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="iso-dots-2" width="5" height="5" patternUnits="userSpaceOnUse">
+                    <circle cx="1.5" cy="1.5" r="0.7" fill="#CBD5E1" />
+                  </pattern>
+                  <pattern id="iso-hatch-2" width="4" height="4" patternUnits="userSpaceOnUse">
+                    <line x1="0" y1="0" x2="0" y2="4" stroke="#CBD5E1" stroke-width="0.8" />
+                  </pattern>
+                </defs>
+                <polygon points="52,138 106,107 160,138 106,169" fill="#F1F5F9" />
+                <polygon points="56,64 104,36 152,64 104,92" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="56,64 104,92 104,132 56,104" fill="url(#iso-dots-2)" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="104,92 152,64 152,104 104,132" fill="url(#iso-hatch-2)" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="78,34 104,19 130,34 104,49" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="78,34 104,49 104,70 78,55" fill="url(#iso-dots-2)" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="104,49 130,34 130,55 104,70" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <h3 class="process-step-title">02. Define</h3>
+            <p class="process-step-desc">
+              Identify the core problem, prioritize user pain points, synthesize qualitative insights, and establish measurable success criteria.
+            </p>
+          </div>
+
+          <!-- Step 03: Design -->
+          <div class="process-col">
+            <div class="process-illustration" aria-hidden="true">
+              <svg width="168" height="142" viewBox="0 0 210 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="iso-dots-3" width="5" height="5" patternUnits="userSpaceOnUse">
+                    <circle cx="1.5" cy="1.5" r="0.7" fill="#CBD5E1" />
+                  </pattern>
+                  <pattern id="iso-hatch-3" width="4" height="4" patternUnits="userSpaceOnUse">
+                    <line x1="0" y1="0" x2="0" y2="4" stroke="#CBD5E1" stroke-width="0.8" />
+                  </pattern>
+                </defs>
+                <polygon points="44,132 104,97 166,133 106,168" fill="#F1F5F9" />
+                <polygon points="52,58 110,24 110,88 52,122" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="52,58 110,24 110,88 52,122" fill="url(#iso-dots-3)" />
+                <polygon points="110,24 126,33 126,97 110,88" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="78,70 116,48 158,72 120,94" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="78,70 120,94 120,148 78,124" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="78,70 120,94 120,148 78,124" fill="url(#iso-dots-3)" />
+                <polygon points="120,94 158,72 158,126 120,148" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="120,94 158,72 158,126 120,148" fill="url(#iso-hatch-3)" />
+              </svg>
+            </div>
+
+            <h3 class="process-step-title">03. Design</h3>
+            <p class="process-step-desc">
+              Create exploratory user flows, low-fidelity wireframes, rapid interactive prototypes, and high-fidelity interfaces adhering to design systems.
+            </p>
+          </div>
+
+          <!-- Step 04: Validate -->
+          <div class="process-col">
+            <div class="process-illustration" aria-hidden="true">
+              <svg width="168" height="142" viewBox="0 0 210 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="iso-dots-4" width="5" height="5" patternUnits="userSpaceOnUse">
+                    <circle cx="1.5" cy="1.5" r="0.7" fill="#CBD5E1" />
+                  </pattern>
+                  <pattern id="iso-hatch-4" width="4" height="4" patternUnits="userSpaceOnUse">
+                    <line x1="0" y1="0" x2="0" y2="4" stroke="#CBD5E1" stroke-width="0.8" />
+                  </pattern>
+                </defs>
+                <polygon points="48,136 105,103 162,136 105,169" fill="#F1F5F9" />
+                <polygon points="46,72 98,42 98,108 46,138" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="46,72 98,42 98,108 46,138" fill="url(#iso-dots-4)" />
+                <polygon points="98,42 110,49 110,115 98,108" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="104,76 146,52 146,112 104,136" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="104,76 146,52 146,112 104,136" fill="url(#iso-hatch-4)" />
+                <polygon points="104,76 92,69 134,45 146,52" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polyline points="116,97 123,103 136,84" fill="none" stroke="#64748B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <h3 class="process-step-title">04. Validate</h3>
+            <p class="process-step-desc">
+              Evaluate usability with real users, gather actionable feedback, identify friction points, and iteratively refine the experience.
+            </p>
+          </div>
+
+          <!-- Step 05: Deliver -->
+          <div class="process-col">
+            <div class="process-illustration" aria-hidden="true">
+              <svg width="168" height="142" viewBox="0 0 210 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="iso-dots-5" width="5" height="5" patternUnits="userSpaceOnUse">
+                    <circle cx="1.5" cy="1.5" r="0.7" fill="#CBD5E1" />
+                  </pattern>
+                  <pattern id="iso-hatch-5" width="4" height="4" patternUnits="userSpaceOnUse">
+                    <line x1="0" y1="0" x2="0" y2="4" stroke="#CBD5E1" stroke-width="0.8" />
+                  </pattern>
+                </defs>
+                <polygon points="48,136 105,103 164,137 107,170" fill="#F1F5F9" />
+                <polygon points="50,94 98,122 98,150 50,122" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="50,94 98,122 98,150 50,122" fill="url(#iso-dots-5)" />
+                <polygon points="98,122 158,87 158,115 98,150" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="98,122 158,87 158,115 98,150" fill="url(#iso-hatch-5)" />
+                <line x1="50" y1="108" x2="98" y2="136" stroke="#94A3B8" stroke-width="1" />
+                <line x1="98" y1="136" x2="158" y2="101" stroke="#94A3B8" stroke-width="1" />
+                <polygon points="50,94 74,56 122,84 98,122" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="50,94 74,56 122,84 98,122" fill="url(#iso-dots-5)" />
+                <polygon points="74,56 134,21 158,87 98,122" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="74,56 134,21 158,87 98,122" fill="url(#iso-hatch-5)" />
+              </svg>
+            </div>
+
+            <h3 class="process-step-title">05. Deliver</h3>
+            <p class="process-step-desc">
+              Prepare comprehensive design specifications, collaborate closely with developers during build, and improve the product post-launch.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================================================
+         SECTION 06: MY SKILLS
+         ======================================================================== -->
+    <section class="section skills-section section-border-bottom" id="services">
+      <div class="container">
+        <div class="process-header-centered">
+          <span class="process-eyebrow">MY SKILLS</span>
+          <h2 class="process-title">Tools &amp; Expertise</h2>
+        </div>
+
+        <!-- 3-Column Architectural Domain Grid -->
+        <div class="skills-columns">
+          <!-- Column 01: UX and Product Design -->
+          <div class="skills-col">
+            <div class="skills-illustration" aria-hidden="true">
+              <svg width="176" height="144" viewBox="0 0 210 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="iso-dots-s1" width="5" height="5" patternUnits="userSpaceOnUse">
+                    <circle cx="1.5" cy="1.5" r="0.7" fill="#CBD5E1" />
+                  </pattern>
+                  <pattern id="iso-hatch-s1" width="4" height="4" patternUnits="userSpaceOnUse">
+                    <line x1="0" y1="0" x2="0" y2="4" stroke="#CBD5E1" stroke-width="0.8" />
+                  </pattern>
+                </defs>
+                <polygon points="50,138 105,106 160,138 105,170" fill="#F1F5F9" />
+                <polygon points="48,74 104,42 160,74 104,106" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="48,74 104,106 104,132 48,100" fill="url(#iso-dots-s1)" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="104,106 160,74 160,100 104,132" fill="url(#iso-hatch-s1)" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="68,46 104,25 140,46 104,67" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="68,46 104,67 104,88 68,67" fill="url(#iso-dots-s1)" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="104,67 140,46 140,67 104,88" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="skills-col-title">01. UX &amp; Product Design</h3>
+            <p class="skills-col-desc">
+              Discovering user needs, defining product flows, and validating usability through research.
+            </p>
+            <ul class="skills-col-list">
+              <li>UX Research</li>
+              <li>Information Architecture</li>
+              <li>User Flows</li>
+              <li>Wireframing</li>
+              <li>Interaction Design</li>
+              <li>Usability Testing</li>
             </ul>
-            <div class="text-center">
-               <a href="assets/files/Ganesh Waghmale_ Resume.pdf" class="cv-btn" download>
-                  Download CV
-               </a>
+          </div>
+
+          <!-- Column 02: UI Design -->
+          <div class="skills-col">
+            <div class="skills-illustration" aria-hidden="true">
+              <svg width="176" height="144" viewBox="0 0 210 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="iso-dots-s2" width="5" height="5" patternUnits="userSpaceOnUse">
+                    <circle cx="1.5" cy="1.5" r="0.7" fill="#CBD5E1" />
+                  </pattern>
+                  <pattern id="iso-hatch-s2" width="4" height="4" patternUnits="userSpaceOnUse">
+                    <line x1="0" y1="0" x2="0" y2="4" stroke="#CBD5E1" stroke-width="0.8" />
+                  </pattern>
+                </defs>
+                <polygon points="48,136 105,103 162,136 105,169" fill="#F1F5F9" />
+                <polygon points="56,96 105,68 154,96 105,124" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="56,96 105,124 105,140 56,112" fill="url(#iso-dots-s2)" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="105,124 154,96 154,112 105,140" fill="url(#iso-hatch-s2)" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="56,66 105,38 154,66 105,94" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="56,66 105,94 105,110 56,82" fill="url(#iso-dots-s2)" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="105,94 154,66 154,82 105,110" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="78,36 105,20 132,36 105,52" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+              </svg>
             </div>
-         </div>
+            <h3 class="skills-col-title">02. UI Design</h3>
+            <p class="skills-col-desc">
+              Visual systems, component libraries, typography, and accessible responsive interfaces.
+            </p>
+            <ul class="skills-col-list">
+              <li>Visual Design</li>
+              <li>Responsive Design</li>
+              <li>Design Systems</li>
+              <li>Accessibility &amp; WCAG</li>
+              <li>Prototyping</li>
+              <li>Developer Handoff</li>
+            </ul>
+          </div>
+
+          <!-- Column 03: Tools & Technologies -->
+          <div class="skills-col">
+            <div class="skills-illustration" aria-hidden="true">
+              <svg width="176" height="144" viewBox="0 0 210 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="iso-dots-s3" width="5" height="5" patternUnits="userSpaceOnUse">
+                    <circle cx="1.5" cy="1.5" r="0.7" fill="#CBD5E1" />
+                  </pattern>
+                  <pattern id="iso-hatch-s3" width="4" height="4" patternUnits="userSpaceOnUse">
+                    <line x1="0" y1="0" x2="0" y2="4" stroke="#CBD5E1" stroke-width="0.8" />
+                  </pattern>
+                </defs>
+                <polygon points="50,136 105,104 160,136 105,168" fill="#F1F5F9" />
+                <polygon points="54,62 96,38 96,102 54,126" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="54,62 96,38 96,102 54,126" fill="url(#iso-dots-s3)" />
+                <polygon points="96,38 110,46 110,110 96,102" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="104,72 148,47 148,112 104,137" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+                <polygon points="104,72 148,47 148,112 104,137" fill="url(#iso-hatch-s3)" />
+                <polygon points="104,72 90,64 134,39 148,47" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3 class="skills-col-title">03. Tools &amp; Technologies</h3>
+            <p class="skills-col-desc">
+              Industry-standard design software and modern AI-enhanced product workflows.
+            </p>
+            <ul class="skills-col-list">
+              <li>Figma</li>
+              <li>Adobe XD</li>
+              <li>Photoshop</li>
+              <li>Illustrator</li>
+              <li>AI-Assisted Tools</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 10-Item Architectural Tool Strip -->
+        <div class="skills-tools-strip">
+          <div class="skills-tool-cell">
+            <span class="skills-tool-name">Figma</span>
+            <span class="skills-tool-meta">Primary Design Tool</span>
+          </div>
+          <div class="skills-tool-cell">
+            <span class="skills-tool-name">Adobe XD</span>
+            <span class="skills-tool-meta">Vector Prototyping</span>
+          </div>
+          <div class="skills-tool-cell">
+            <span class="skills-tool-name">Photoshop</span>
+            <span class="skills-tool-meta">Visual Production</span>
+          </div>
+          <div class="skills-tool-cell">
+            <span class="skills-tool-name">Illustrator</span>
+            <span class="skills-tool-meta">Vector Branding</span>
+          </div>
+          <div class="skills-tool-cell">
+            <span class="skills-tool-name">Research</span>
+            <span class="skills-tool-meta">Discovery &amp; Testing</span>
+          </div>
+          <div class="skills-tool-cell">
+            <span class="skills-tool-name">Wireframing</span>
+            <span class="skills-tool-meta">Information Architecture</span>
+          </div>
+          <div class="skills-tool-cell">
+            <span class="skills-tool-name">Prototyping</span>
+            <span class="skills-tool-meta">Interactive Microflows</span>
+          </div>
+          <div class="skills-tool-cell">
+            <span class="skills-tool-name">Design Systems</span>
+            <span class="skills-tool-meta">Tokens &amp; Atoms</span>
+          </div>
+          <div class="skills-tool-cell">
+            <span class="skills-tool-name">UI Design</span>
+            <span class="skills-tool-meta">Visual Craft</span>
+          </div>
+          <div class="skills-tool-cell">
+            <span class="skills-tool-name">Interaction Design</span>
+            <span class="skills-tool-meta">User Journey</span>
+          </div>
+        </div>
       </div>
-   </section>
-   <!--<< banner >>-->
+    </section>
 
+  </main>
 
-
-   <!--<< About 01 >>-->
-   <section class="about-section-v01 check-box-style mb-common pt-100 pb-100" id="about">
-      <div class="container">
-         <div class="edu-expri-head">
-            <div class="section-title mb-60">
-               <span class="section-sub aos-init aos-animate" data-aos="fade-down" data-aos-duration="1000">
-                  About Me
-               </span>
-               <h3 class="fw-500 mt-3 aos-init aos-animate" data-aos="fade-down" data-aos-duration="1500">
-                  <span class="d-flex justify-content-end">I’m a UI/UX Designer with 4+ years of experience,</span>
-                  helping teams and companies solve design challenges and deliver user-centered digital products.
-               </h3>
-            </div>
-         </div>
-         <div class="row g-lg-4 g-4 justify-content-between">
-            <div class="col-lg-5">
-               <div class="about-thumbv1">
-                  <img src="assets/img/about/about-v1.png" alt="img" class="round10">
-               </div>
-            </div>
-            <div class="col-lg-7">
-               <div class="about-content-v1">
-                  <div class="section-title mb-xxl-5 mb-sm-4 mb-3">
-                     <h2 class="stitle fw-500 mt-3 aos-init aos-animate" data-aos="fade-down" data-aos-duration="1500">
-                        To Create Artistic And
-                        <span class="text-storkes d-block">
-                           Creative Design
-                        </span>
-                     </h2>
-                  </div>
-                  <div class="about-content-inner d-flex justify-content-end">
-                     <div class="boxes">
-                        <a href="#" class="arrow">
-                           <img src="assets/img/blog/arrow-down.png" alt="img">
-                        </a>
-                        <div class="right-comp">
-                           <p class="pra-clr">
-                              I am a passionate designer dedicated to creating intuitive and beautiful digital
-                              experiences. With over a decade of experience, I help brands tell their stories through
-                              design.
-                           </p>
-                           <a href="#" class="hover-circle cmborder wow fadeInUp" data-wow-duration="1.6s"
-                              style="visibility: visible; animation-duration: 1.6s; animation-name: fadeInUp;">
-                              <span class="box">
-                                 <i class="bi bi-arrow-up-right"></i>
-                                 <span class="textmore">
-                                    About Me
-                                 </span>
-                              </span>
-                           </a>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </div>
-      </div>
-   </section>
-   <!--<< About 01 >>-->
-
-   <!--<< Exprience001 >>-->
-   <section class="exprience-section-v01 check-box-style mb-common pt-100 pb-100" id="reprot">
-      <div class="container">
-         <div class="section-title mb-60">
-            <span class="section-sub aos-init aos-animate" data-aos="fade-down" data-aos-duration="1000">
-               Timeline Period
+  <!-- ========================================================================
+       SECTION 07: REDESIGNED FOOTER (DIRECT CONTACT & NAVIGATION)
+       ======================================================================== -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-main">
+        <!-- Brand & Role Column -->
+        <div class="footer-brand-col">
+          <a href="#home" class="nav-brand" data-scroll-target="home" aria-label="Ganesh Waghmale Portfolio Home">
+            <img src="/assets/G_Logo-Cgd1tlWj.svg" alt="Ganesh Waghmale" class="brand-logo" width="140" height="40" loading="lazy" />
+          </a>
+          <p class="footer-tagline">
+            UI/UX &amp; Product Designer crafting intuitive, research-led digital experiences for web and mobile.
+          </p>
+          <div class="footer-status-pill">
+            <span class="pulse-dot-wrap" aria-hidden="true">
+              <span class="pulse-dot-ring"></span>
+              <span class="pulse-dot-core"></span>
             </span>
-            <h2 class="stitle fw-500 mt-3 aos-init aos-animate" data-aos="fade-down" data-aos-duration="1500">
-               My Work Experience And
-               <span class="text-storkes d-block">
-                  My Education
-               </span>
-            </h2>
-         </div>
-         <div class="row g-xxl-4 g-4 justify-content-between">
-            <div class="col-lg-1 d-lg-block d-none">
-               <div class="edu-lining d-lg-block d-none">
-                  <div class="edu-l1"><i class="bi bi-dot"></i></div>
-                  <div class="edu-l1"><i class="bi bi-dot"></i></div>
-                  <div class="edu-l1"><i class="bi bi-dot"></i></div>
-               </div>
-            </div>
-            <div class="col-lg-5 col-md-6">
-               <div class="education-inner">
-                  <div class="education-item cmn-shadow round8">
-                     <div class="educa-head">
-                        <h4>
-                           <a href="#" class="white">
-                              UX Designer, Talkd
-                           </a>
-                        </h4>
-                        <span class="pra-clr">
-                           ( Feb 2024 - Present )
-                        </span>
-                     </div>
-                     <p class="pra-clr">
-                        Designed end-to-end user experiences across multiple projects, delivering wireframes, UI
-                        layouts, prototypes, and final visual designs.
-                     </p>
-                  </div>
-                  <div class="education-item cmn-shadow round8">
-                     <div class="educa-head">
-                        <h4>
-                           <a href="#" class="white">
-                              UI/ UX Designer, Healthpole
-                           </a>
-                        </h4>
-                        <span class="pra-clr">
-                           ( Dec 2021 - Jan 2024 )
-                        </span>
-                     </div>
-                     <p class="pra-clr">
-                        Designed and optimized user flows, wireframes, and interactive prototypes for a healthcare app
-                        used by patients and doctors.
-                     </p>
-                  </div>
-                  <div class="education-item cmn-shadow round8">
-                     <div class="educa-head">
-                        <h4>
-                           <a href="#" class="white">
-                              Graphics Designer, Healthpole
-                           </a>
-                        </h4>
-                        <span class="pra-clr">
-                           ( Aug 2019 - Nov 2021 )
-                        </span>
-                     </div>
-                     <p class="pra-clr">
-                        Created marketing collaterals (social media creatives, banners, brochures) that increased brand
-                        visibility and product adoption.
-                     </p>
-                  </div>
-                  <div class="education-item cmn-shadow round8">
-                     <div class="educa-head">
-                        <h4>
-                           <a href="#" class="white">
-                              Graphics Designer, Affinity Express, Inc
-                           </a>
-                        </h4>
-                        <span class="pra-clr">
-                           ( Jan 2019 - July 2019 )
-                        </span>
-                     </div>
-                     <p class="pra-clr">
-                        Designed high-quality visuals and layouts for digital and print media across multiple client
-                        brands.
-                     </p>
-                  </div>
-                  <div class="education-item cmn-shadow round8">
-                     <div class="educa-head">
-                        <h4>
-                           <a href="#" class="white">
-                              Graphics Designer, Bizbee Technologies
-                           </a>
-                        </h4>
-                        <span class="pra-clr">
-                           ( June 2018 - Dec 2018 )
-                        </span>
-                     </div>
-                     <p class="pra-clr">
-                        Designed logos, banners, and promotional materials, contributing to the companys digital
-                        marketing campaigns.
-                     </p>
-                  </div>
-               </div>
-            </div>
-            <div class="col-lg-1 d-lg-block d-none">
-               <div class="edu-lining m-auto d-lg-block d-none">
-                  <div class="edu-l1"><i class="bi bi-dot"></i></div>
-                  <div class="edu-l1"><i class="bi bi-dot"></i></div>
-                  <div class="edu-l1"><i class="bi bi-dot"></i></div>
-               </div>
-            </div>
-            <div class="col-lg-5 col-md-6">
-               <div class="education-inner">
-                  <div class="education-item cmn-shadow round8">
-                     <div class="educa-head">
-                        <h4>
-                           <a href="#" class="white">
-                              Certified UI/UX Designing
-                           </a>
-                        </h4>
-                        <span class="pra-clr">
-                           ( 2020 )
-                        </span>
-                     </div>
-                     <p class="pra-clr">
-                        Creative Concept
-                     </p>
-                  </div>
-                  <div class="education-item cmn-shadow round8">
-                     <div class="educa-head">
-                        <h4>
-                           <a href="#" class="white">
-                              Certified Graphics & 2D Animation
-                           </a>
-                        </h4>
-                        <span class="pra-clr">
-                           ( 2015 - 2016 )
-                        </span>
-                     </div>
-                     <p class="pra-clr">
-                        Doodle Design, Satara
-                     </p>
-                  </div>
-                  <div class="education-item cmn-shadow round8">
-                     <div class="educa-head">
-                        <h4>
-                           <a href="#" class="white">
-                              B.Sc. Animation Science
-                           </a>
-                        </h4>
-                        <span class="pra-clr">
-                           ( 2014 - 2017 )
-                        </span>
-                     </div>
-                     <p class="pra-clr">
-                        Yashwantrao Chavan Institute of Science
-                     </p>
-                  </div>
-               </div>
-            </div>
-         </div>
-      </div>
-   </section>
-   <!--<< Exprience001 >>-->
+            <span>Open to new UX opportunities</span>
+          </div>
+        </div>
 
-   <!--<< Exprience >>-->
-   <section class="exprience-section-v1 check-box-style mb-common pt-100 pb-100" id="skill">
-      <div class="container">
-         <div class="section-title text-center mb-60">
-            <span class="section-sub aos-init aos-animate" data-aos="fade-down" data-aos-duration="1000">
-               Professional Skills
-            </span>
-            <h2 class="stitle fw-500 mt-3 aos-init aos-animate" data-aos="fade-down" data-aos-duration="1500">
-               I Craft Wonderful Digital Experiences
-               <span class="text-storkes d-block">
-                  For Brands
-               </span>
-            </h2>
-         </div>
-         <div class="row g-xxl-4 g-3 justify-content-center">
-            <div class="col-lg-3 col-md-6 col-sm-6 aos-init aos-animate" data-aos="fade-up" data-aos-duration="1200">
-               <div class="exprience-item cmn-shadow round50 d-center">
-                  <div class="box d-flex align-items-center">
-                     <div class="expri-icon">
-                        <img src="assets/img/project/s1.png" alt="img">
-                     </div>
-                     <div class="expri-cont">
-                        <span class="white sub-wu">
-                           UI / UX Design
-                        </span>
+        <!-- Direct Contact Column (Email & Mobile) -->
+        <div class="footer-contact-col">
+          <span class="footer-col-label">DIRECT CONTACT</span>
 
-                     </div>
-                  </div>
-               </div>
+          <div class="footer-contact-cards">
+            <div class="footer-contact-card">
+              <div class="footer-contact-card-info">
+                <span class="footer-contact-kind">Email</span>
+                <a href="mailto:ganesh.waghmale2@gmail.com" id="ganesh-email-value" class="footer-contact-link">ganesh.waghmale2@gmail.com</a>
+              </div>
+              <button type="button" class="connect-copy-btn copy-email-btn" data-copy-target="ganesh-email-value" data-default-label="Copy">
+                <span class="copy-btn-label">Copy</span>
+              </button>
+              <span class="visually-hidden" role="status" aria-live="polite" data-copy-status="ganesh-email-value"></span>
             </div>
-            <div class="col-lg-3 col-md-6 col-sm-6 aos-init aos-animate" data-aos="fade-up" data-aos-duration="1400">
-               <div class="exprience-item cmn-shadow round50 d-center">
-                  <div class="box d-flex align-items-center">
-                     <div class="expri-icon">
-                        <img src="assets/img/project/s2.png" alt="img">
-                     </div>
-                     <div class="expri-cont">
-                        <span class="white sub-wu">
-                           Figma & Invision
-                        </span>
 
-                     </div>
-                  </div>
-               </div>
+            <div class="footer-contact-card">
+              <div class="footer-contact-card-info">
+                <span class="footer-contact-kind">Mobile Number</span>
+                <a href="tel:+918308149010" id="ganesh-phone-value" class="footer-contact-link">+91 83081 49010</a>
+              </div>
+              <button type="button" class="connect-copy-btn copy-email-btn" data-copy-target="ganesh-phone-value" data-default-label="Copy">
+                <span class="copy-btn-label">Copy</span>
+              </button>
+              <span class="visually-hidden" role="status" aria-live="polite" data-copy-status="ganesh-phone-value"></span>
             </div>
-            <div class="col-lg-3 col-md-6 col-sm-6 aos-init aos-animate" data-aos="fade-up" data-aos-duration="1600">
-               <div class="exprience-item cmn-shadow round50 d-center">
-                  <div class="box d-flex align-items-center">
-                     <div class="expri-icon">
-                        <img src="assets/img/project/s3.png" alt="img">
-                     </div>
-                     <div class="expri-cont">
-                        <span class="white sub-wu">
-                           Prototyping
-                        </span>
+          </div>
+        </div>
 
-                     </div>
-                  </div>
-               </div>
-            </div>
-            <div class="col-lg-3 col-md-6 col-sm-6 aos-init aos-animate" data-aos="fade-up" data-aos-duration="1800">
-               <div class="exprience-item cmn-shadow round50 d-center">
-                  <div class="box d-flex align-items-center">
-                     <div class="expri-icon">
-                        <img src="assets/img/project/s4.png" alt="img">
-                     </div>
-                     <div class="expri-cont">
-                        <span class="white sub-wu">
-                           Interaction Design
-                        </span>
+        <!-- Quick Navigation & Socials Column -->
+        <div class="footer-nav-col">
+          <span class="footer-col-label">EXPLORE</span>
+          <nav class="footer-nav-grid" aria-label="Footer Navigation">
+            <a href="#home" data-scroll-target="home">Home</a>
+            <a href="#about" data-scroll-target="about">About</a>
+            <a href="#case-studies" data-scroll-target="case-studies">Case Study</a>
+            <a href="#process" data-scroll-target="process">UX Approach</a>
+            <a href="#services" data-scroll-target="services">Skills</a>
+            <a href="assets/Ganesh_Waghmale_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+          </nav>
 
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </div>
-      </div>
-   </section>
-   <!--<< Exprience >>-->
-
-   <!--<< Connected >>-->
-   <!-- Text SLider Start -->
-   <section class="textslide-solution position-relative">
-      <div class="textsslide-hoverbox d-flex justify-content-center">
-         <a href="protfolio.html" class="hover-circle cmborder wow fadeInUp" data-wow-duration="1.6s"
-            style="visibility: visible; animation-duration: 1.6s; animation-name: fadeInUp;">
-            <span class="box">
-               <i class="bi bi-arrow-up-right title"></i>
-               <span class="textmore">
-                  Let`s Connect
-               </span>
-            </span>
-         </a>
-      </div>
-      <div class="version-two-marque">
-         <div class="mycustom-marque2">
-            <div class="scrolling-wrap">
-               <div class="comm">
-                  <div class="cmn-textslide">Branding Desig</div>
-                  <div><span class="slach">/</span></div>
-                  <div class="cmn-textslide">App Development</div>
-                  <div><span class="slach">/</span></div>
-                  <div class="cmn-textslide textitalick">Branding &amp; Identity</div>
-                  <div><span class="slach">/</span></div>
-                  <div class="cmn-textslide">Web Development /</div>
-               </div>
-               <div class="comm">
-                  <div class="cmn-textslide">Branding Desig</div>
-                  <div><span class="slach">/</span></div>
-                  <div class="cmn-textslide">App Development</div>
-                  <div><span class="slach">/</span></div>
-                  <div class="cmn-textslide textitalick">Branding &amp; Identity</div>
-                  <div><span class="slach">/</span></div>
-                  <div class="cmn-textslide">Web Development</div>
-               </div>
-            </div>
-         </div>
-      </div>
-      <div class="version-one-marque">
-         <div class="mycustom-marque">
-            <div class="scrolling-wrap">
-               <div class="comm">
-                  <div class="cmn-textslide">Branding Desig</div>
-                  <div><span class="slach">/</span></div>
-                  <div class="cmn-textslide">App Development</div>
-                  <div><span class="slach">/</span></div>
-                  <div class="cmn-textslide textitalick">Branding &amp; Identity</div>
-                  <div><span class="slach">/</span></div>
-                  <div class="cmn-textslide">Web Development /</div>
-               </div>
-               <div class="comm">
-                  <div class="cmn-textslide">Branding Desig</div>
-                  <div><span class="slach">/</span></div>
-                  <div class="cmn-textslide">App Development</div>
-                  <div><span class="slach">/</span></div>
-                  <div class="cmn-textslide textitalick">Branding &amp; Identity</div>
-                  <div><span class="slach">/</span></div>
-                  <div class="cmn-textslide">Web Development</div>
-               </div>
-            </div>
-         </div>
-      </div>
-   </section>
-   <!-- Text Slider End -->
-   <!--<< Connected >>-->
-
-   <!--<< Working Depend >>-->
-   <!-- <section class="quality-section check-box-style mb-common pt-100 pb-100" id="serv">
-      <div class="container">
-         <div class="cus__mb60  d-md-flex d-grid align-items-end justify-content-between gap-3">
-            <div class="section-title">
-               <span class="section-sub aos-init aos-animate" data-aos="fade-down" data-aos-duration="1000">
-                  Quality Services
-               </span>
-               <h2 class="stitle fw-500 mt-3 aos-init aos-animate" data-aos="fade-down" data-aos-duration="1500">
-                  My Speciality Depends on
-                  <span class="text-storkes d-block">
-                     My Quality
-                  </span>
-               </h2>
-            </div>
-            <div class="d-inline-flex align-items-center gap-3">
-               <div class="mcustom__next1 cmn-slide-btn cmn-shadow d-center round50" tabindex="0" role="button"
-                  aria-label="Next slide" aria-controls="swiper-wrapper-dcc73f4f2772aa54">
-                  <i class="bi bi-chevron-left"></i>
-               </div>
-               <div class="mcustom__prev1 cmn-slide-btn cmn-shadow d-center round50" tabindex="0" role="button"
-                  aria-label="Previous slide" aria-controls="swiper-wrapper-dcc73f4f2772aa54">
-                  <i class="bi bi-chevron-right"></i>
-               </div>
-            </div>
-         </div>
-         <div class="swiper quality-working-wrap swiper-initialized swiper-horizontal swiper-backface-hidden">
-            <div class="swiper-wrapper" id="swiper-wrapper-dcc73f4f2772aa54" aria-live="polite"
-               style="display: flex !important; flex-direction: row !important;">
-               <div class="swiper-slide swiper-slide-active" role="group" aria-label="1 / 4" data-swiper-slide-index="0"
-                  style="width: 446px; margin-right: 24px;">
-                  <div class="quality-work-items cmn-shadow round8">
-                     <h3 class="white">
-                        <a href="service.html" class="white">
-                           <span class="d-block white">Web</span>
-                           Development
-                        </a>
-                     </h3>
-                     <ul class="label-exlist d-flex flex-column gap-2"
-                        style="padding-left: 0 !important; margin-left: 0 !important; list-style: none !important;">
-                        <li>
-                           <a href="service.html" class="d-flex align-items-center pra-clr">
-                              + Wordpress
-                           </a>
-                        </li>
-                        <li>
-                           <a href="service.html" class="d-flex align-items-center pra-clr">
-                              + eCommerce
-                           </a>
-                        </li>
-                        <li>
-                           <a href="service.html" class="d-flex align-items-center pra-clr">
-                              + Laravel
-                           </a>
-                        </li>
-                     </ul>
-                     <div class="pri-btn">
-                        <a href="service.html" class="d-flex align-items-center gap-2 pra-clr fw-500">
-                           See Pricing
-                           <span class="arrows">
-                              <img src="assets/img/blog/right-arrow.png" alt="img">
-                           </span>
-                        </a>
-                     </div>
-                  </div>
-               </div>
-               <div class="swiper-slide swiper-slide-next" role="group" aria-label="2 / 4" data-swiper-slide-index="1"
-                  style="width: 446px; margin-right: 24px;">
-                  <div class="quality-work-items cmn-shadow round8">
-                     <h3 class="white">
-                        <a href="service.html" class="white">
-                           Ui/Ux Mobile
-                           <span class="d-block white">Design</span>
-                        </a>
-                     </h3>
-                     <ul class="label-exlist d-flex flex-column gap-2"
-                        style="padding-left: 0 !important; margin-left: 0 !important; list-style: none !important;">
-                        <li>
-                           <a href="service.html" class="d-flex align-items-center pra-clr">
-                              + Ui/Ux Design
-                           </a>
-                        </li>
-                        <li>
-                           <a href="service.html" class="d-flex align-items-center pra-clr">
-                              + Landing
-                           </a>
-                        </li>
-                        <li>
-                           <a href="service.html" class="d-flex align-items-center pra-clr">
-                              + Mobile &amp; Web App
-                           </a>
-                        </li>
-                     </ul>
-                     <div class="pri-btn">
-                        <a href="service.html" class="d-flex align-items-center gap-2 pra-clr fw-500">
-                           See Pricing
-                           <span class="arrows">
-                              <img src="assets/img/blog/right-arrow.png" alt="img">
-                           </span>
-                        </a>
-                     </div>
-                  </div>
-               </div>
-               <div class="swiper-slide" role="group" aria-label="3 / 4" data-swiper-slide-index="2"
-                  style="width: 446px; margin-right: 24px;">
-                  <div class="quality-work-items cmn-shadow round8">
-                     <h3 class="white">
-                        <a href="service.html" class="white">
-                           Application
-                           <span class="d-block white">Design</span>
-                        </a>
-                     </h3>
-                     <ul class="label-exlist d-flex flex-column gap-2"
-                        style="padding-left: 0 !important; margin-left: 0 !important; list-style: none !important;">
-                        <li>
-                           <a href="service.html" class="d-flex align-items-center pra-clr">
-                              + iOS & Android
-                           </a>
-                        </li>
-                        <li>
-                           <a href="service.html" class="d-flex align-items-center pra-clr">
-                              + Prototype
-                           </a>
-                        </li>
-                        <li>
-                           <a href="service.html" class="d-flex align-items-center pra-clr">
-                              + Custom Apps
-                           </a>
-                        </li>
-                     </ul>
-                     <div class="pri-btn">
-                        <a href="service.html" class="d-flex align-items-center gap-2 pra-clr fw-500">
-                           See Pricing
-                           <span class="arrows">
-                              <img src="assets/img/blog/right-arrow.png" alt="img">
-                           </span>
-                        </a>
-                     </div>
-                  </div>
-               </div>
-               <div class="swiper-slide" role="group" aria-label="4 / 4" data-swiper-slide-index="3"
-                  style="width: 446px; margin-right: 24px;">
-                  <div class="quality-work-items cmn-shadow round8">
-                     <h3 class="white">
-                        <a href="service.html" class="white">
-                           <span class="d-block white">Branding</span>
-                           Strategy
-                        </a>
-                     </h3>
-                     <ul class="label-exlist d-flex flex-column gap-2"
-                        style="padding-left: 0 !important; margin-left: 0 !important; list-style: none !important;">
-                        <li>
-                           <a href="service.html" class="d-flex align-items-center pra-clr">
-                              + Logo Design
-                           </a>
-                        </li>
-                        <li>
-                           <a href="service.html" class="d-flex align-items-center pra-clr">
-                              + Identity
-                           </a>
-                        </li>
-                        <li>
-                           <a href="service.html" class="d-flex align-items-center pra-clr">
-                              + Marketing
-                           </a>
-                        </li>
-                     </ul>
-                     <div class="pri-btn">
-                        <a href="service.html" class="d-flex align-items-center gap-2 pra-clr fw-500">
-                           See Pricing
-                           <span class="arrows">
-                              <img src="assets/img/blog/right-arrow.png" alt="img">
-                           </span>
-                        </a>
-                     </div>
-                  </div>
-               </div>
-            </div>
-            <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span>
-         </div>
-         <div class="service-hoverbox d-flex justify-content-center">
-            <a href="service.html" class="hover-circle cmborder wow fadeInUp" data-wow-duration="1.6s"
-               style="visibility: visible; animation-duration: 1.6s; animation-name: fadeInUp;">
-               <span class="box">
-                  <i class="bi bi-arrow-up-right"></i>
-                  <span class="textmore">
-                     Projects All
-                  </span>
-               </span>
+          <div class="footer-socials">
+            <a href="https://www.linkedin.com/in/ganesh-waghmale" target="_blank" rel="noopener noreferrer" class="social-circle-btn linkedin" aria-label="LinkedIn Profile">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.64a1.62 1.62 0 1 0 0 3.24 1.62 1.62 0 0 0 0-3.24Z"/></svg>
             </a>
-         </div>
+            <a href="mailto:ganesh.waghmale2@gmail.com" class="social-circle-btn email" aria-label="Email Ganesh Waghmale">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+            <button type="button" id="scroll-to-top-btn" class="social-circle-btn top-btn" aria-label="Scroll Back to Top">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+            </button>
+          </div>
+        </div>
       </div>
-   </section> -->
-   <!--<< Working Depend >>-->
 
-   <!--<< Sponsor >>-->
-   <section class="sponsor-sections check-box-style mb-common pt-100 pb-100">
-      <div class="container">
-         <div class="sponsor__area">
-            <div class="section-title text-center mb-60">
-               <span class="section-sub text-capitalize aos-init aos-animate" data-aos="fade-down"
-                  data-aos-duration="1000">
-                  Worked with companies
-               </span>
-            </div>
-            <div class="swiper sponsor__wrap swiper-initialized swiper-horizontal swiper-backface-hidden">
-               <div class="swiper-wrapper" id="swiper-wrapper-5bcdcf975d82e9c2" aria-live="off"
-                  style="transition-duration: 0ms; transform: translate3d(-282px, 0px, 0px);">
-                  <div class="sponsor__slide swiper-slide cmn-shadow round8 d-center swiper-slide-prev" role="group"
-                     aria-label="1 / 6" data-swiper-slide-index="0" style="width: 258px; margin-right: 24px;">
-                     <img src="assets/img/sponsor/partner1.png" alt="img">
-                  </div>
-                  <div class="sponsor__slide swiper-slide cmn-shadow round8 d-center swiper-slide-active" role="group"
-                     aria-label="2 / 6" data-swiper-slide-index="1" style="width: 258px; margin-right: 24px;">
-                     <img src="assets/img/sponsor/partner2.png" alt="img">
-                  </div>
-                  <div class="sponsor__slide swiper-slide cmn-shadow round8 d-center swiper-slide-next" role="group"
-                     aria-label="3 / 6" data-swiper-slide-index="2" style="width: 258px; margin-right: 24px;">
-                     <img src="assets/img/sponsor/partner3.png" alt="img">
-                  </div>
-                  <div class="sponsor__slide swiper-slide cmn-shadow round8 d-center" role="group" aria-label="4 / 6"
-                     data-swiper-slide-index="3" style="width: 258px; margin-right: 24px;">
-                     <img src="assets/img/sponsor/partner4.png" alt="img">
-                  </div>
-                  <div class="sponsor__slide swiper-slide cmn-shadow round8 d-center" role="group" aria-label="5 / 6"
-                     data-swiper-slide-index="4" style="width: 258px; margin-right: 24px;">
-                     <img src="assets/img/sponsor/partner5.png" alt="img">
-                  </div>
-                  <div class="sponsor__slide swiper-slide cmn-shadow round8 d-center" role="group" aria-label="6 / 6"
-                     data-swiper-slide-index="5" style="width: 258px; margin-right: 24px;">
-                     <img src="assets/img/sponsor/partner1.png" alt="img">
-                  </div>
-               </div>
-               <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span>
-            </div>
-         </div>
+      <div class="footer-bottom">
+        <p>© 2026 Ganesh Waghmale. All rights reserved.</p>
+        <p>Crafted with empathy, clarity, and user focus.</p>
       </div>
-   </section>
-   <!--<< Sponsor >>-->
+    </div>
+  </footer>
 
-   <!--<< Working >>-->
-   <section class="working-section check-box-style mb-common pt-100 pb-100" id="ports">
-      <div class="container">
-         <div class="cus__mb60  d-md-flex d-grid align-items-center justify-content-between gap-3">
-            <div class="section-title">
-               <span class="section-sub aos-init aos-animate" data-aos="fade-down" data-aos-duration="1000">
-                  My Works
-               </span>
-               <h2 class="stitle fw-500 mt-3 aos-init aos-animate" data-aos="fade-down" data-aos-duration="1500">
-                  Look at My Portfolio &amp; Give Me
-                  <span class="text-storkes d-block">
-                     Your Feedback
-                  </span>
-               </h2>
-               <div class="select-work d-flex align-items-start">
-                  <div class="d-flex flex-wrap align-items-center gap-md-4 gap-2 white">
-                     <span class="pra-clr">
-                        Selected work *
-                     </span>
-                     (2020-2024)
-                  </div>
-                  <img src="assets/img/blog/half-arrow.png" alt="img" class="half-arrow">
-               </div>
-            </div>
-            <div class="blog-hoverbox">
-               <a href="protfolio.html" class="hover-circle cmborder wow fadeInUp" data-wow-duration="1.6s"
-                  style="visibility: visible; animation-duration: 1.6s; animation-name: fadeInUp;">
-                  <span class="box">
-                     <i class="bi bi-arrow-up-right"></i>
-                     <span class="textmore">
-                        Projects All
-                     </span>
-                  </span>
-               </a>
-            </div>
-         </div>
-         <div class="working-project-wrap d-flex align-items-center justify-content-between">
-            <div class="mcustom__next1 d-none d-sm-block" tabindex="0" role="button" aria-label="Next slide"
-               aria-controls="swiper-wrapper-dcc73f4f2772aa54">
-               <img src="assets/img/blog/left-arrow.png" alt="">
-            </div>
-            <div class="swiper working-wrap swiper-initialized swiper-horizontal swiper-backface-hidden">
-               <div class="swiper-wrapper" id="swiper-wrapper-43625de29a87333b" aria-live="off"
-                  style="transition-duration: 0ms; transform: translate3d(-1500px, 0px, 0px);">
-
-
-
-
-                  <div class="swiper-slide swiper-slide-next" role="group" aria-label="1 / 4"
-                     data-swiper-slide-index="0" style="width: 500px;">
-                     <div class="working-work-items cmn-shadow round8">
-                        <div class="thumb round8 position-relative mb-30">
-                           <img src="assets/img/blog/work1.png" alt="img" class="round8">
-                           <span class="bade-kit round100 d-inline-flex justify-content-center align-items-center">
-                              Case Study
-                           </span>
-                        </div>
-                        <div class="working-content">
-                           <h4 class="mb-xxl-2 mb-2">
-                              <a href="#" class="white" data-bs-toggle="modal" data-bs-target="#projectModal"
-                                 data-image="assets/img/project/work1.jpg">
-                                 Revolve EV App Case Study
-                              </a>
-                           </h4>
-                           <span class="pra-clr d-block">
-                              March, 2024
-                           </span>
-                        </div>
-                     </div>
-                  </div>
-                  <div class="swiper-slide" role="group" aria-label="2 / 4" data-swiper-slide-index="1"
-                     style="width: 500px;">
-                     <div class="working-work-items cmn-shadow round8">
-                        <div class="thumb round8 position-relative mb-30">
-                           <img src="assets/img/blog/work2.png" alt="img" class="round8">
-                           <span class="bade-kit round100 d-inline-flex justify-content-center align-items-center">
-                              Case Study
-                           </span>
-                        </div>
-                        <div class="working-content">
-                           <h4 class="mb-xxl-2 mb-2">
-                              <a href="#" class="white" data-bs-toggle="modal" data-bs-target="#projectModal"
-                                 data-image="assets/img/project/work2.jpg">
-                                 KYC
-                              </a>
-                           </h4>
-                           <span class="pra-clr d-block">
-                              September, 2025
-                           </span>
-                        </div>
-                     </div>
-                  </div>
-                  <div class="swiper-slide swiper-slide-prev" role="group" aria-label="3 / 4"
-                     data-swiper-slide-index="2" style="width: 500px;">
-                     <div class="working-work-items cmn-shadow round8">
-                        <div class="thumb round8 position-relative mb-30">
-                           <img src="assets/img/blog/work3.png" alt="img" class="round8">
-                           <span class="bade-kit round100 d-inline-flex justify-content-center align-items-center">
-                              Case Study
-                           </span>
-                        </div>
-                        <div class="working-content">
-                           <h4 class="mb-xxl-2 mb-2">
-                              <a href="#" class="white" data-bs-toggle="modal" data-bs-target="#projectModal"
-                                 data-image="assets/img/project/work3.jpg">
-                                 Expense Dashboard
-                              </a>
-                           </h4>
-                           <span class="pra-clr d-block">
-                              September, 2025
-                           </span>
-                        </div>
-                     </div>
-                  </div>
-                  <div class="swiper-slide swiper-slide-active" role="group" aria-label="4 / 4"
-                     data-swiper-slide-index="3" style="width: 500px;">
-                     <div class="working-work-items cmn-shadow round8">
-                        <div class="thumb round8 position-relative mb-30">
-                           <img src="assets/img/blog/work4.png" alt="img" class="round8">
-                           <span class="bade-kit round100 d-inline-flex justify-content-center align-items-center">
-                              Website
-                           </span>
-                        </div>
-                        <div class="working-content">
-                           <h4 class="mb-xxl-2 mb-2">
-                              <a href="#" class="white" data-bs-toggle="modal" data-bs-target="#projectModal"
-                                 data-image="assets/img/project/work4.jpg">
-                                 Fintech
-                              </a>
-                           </h4>
-                           <span class="pra-clr d-block">
-                              September, 2025
-                           </span>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-               <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span>
-            </div>
-            <div class="mcustom__prev1 d-none d-sm-block" tabindex="0" role="button" aria-label="Previous slide"
-               aria-controls="swiper-wrapper-dcc73f4f2772aa54">
-               <img src="assets/img/blog/right-arrow.png" alt="">
-            </div>
-         </div>
-         <div class="text-center mt-4 d-sm-none d-block">
-            <div class="d-inline-flex justify-content-center gap-4">
-               <div class="mcustom__next1" tabindex="0" role="button" aria-label="Next slide"
-                  aria-controls="swiper-wrapper-dcc73f4f2772aa54">
-                  <img src="assets/img/blog/left-arrow.png" alt="">
-               </div>
-               <div class="mcustom__prev1" tabindex="0" role="button" aria-label="Previous slide"
-                  aria-controls="swiper-wrapper-dcc73f4f2772aa54">
-                  <img src="assets/img/blog/right-arrow.png" alt="">
-               </div>
-            </div>
-         </div>
+  <!-- ========================================================================
+       MODAL 01: CASE STUDY DETAIL DEEP DIVE (15 POINTS)
+       ======================================================================== -->
+  <dialog id="case-study-modal" class="portfolio-dialog" closedby="any" aria-labelledby="case-study-title">
+    <div class="modal-header">
+      <div class="modal-header-left">
+        <button type="button" class="modal-back-btn" data-close-dialog="case-study-modal">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 19-7-7 7-7M19 12H5"/></svg>
+          <span>Back to Portfolio</span>
+        </button>
+        <span style="color: #CBD5E1;" aria-hidden="true">|</span>
+        <span id="case-study-header-cat" class="modal-cat-pill">CASE STUDY</span>
       </div>
-   </section>
-   <!--<< Working >>-->
 
-   <!--<< testimonial >>-->
-   <!-- <section class="testimonial-section-v1 check-box-style mb-common pt-100 pb-100" id="testi">
-      <div class="container">
-         <div class="section-title text-center mb-60">
-            <span class="section-sub aos-init aos-animate" data-aos="fade-down" data-aos-duration="1000">
-               Latest News
+      <div class="modal-header-right">
+        <button type="button" id="case-study-share-btn" class="modal-icon-btn" aria-label="Share Case Study">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+          <span id="share-copied-badge" class="share-tooltip" hidden>Link Copied!</span>
+        </button>
+        <button type="button" class="modal-icon-btn" data-close-dialog="case-study-modal" aria-label="Close Case Study">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="modal-content" id="case-study-modal-body">
+      <!-- Populated dynamically by script.js -->
+    </div>
+  </dialog>
+
+  <!-- ========================================================================
+       MODAL 02: PRINTABLE / DOWNLOADABLE RESUME
+       ======================================================================== -->
+  <dialog id="resume-modal" class="portfolio-dialog dialog-md" closedby="any" aria-labelledby="resume-title">
+    <div class="modal-header no-print">
+      <div class="modal-header-left">
+        <span style="width: 0.625rem; height: 0.625rem; border-radius: 9999px; background-color: var(--accent-blue); flex-shrink: 0;" aria-hidden="true"></span>
+        <span class="eyebrow" style="color: #334155;">Curriculum Vitae · Ganesh Waghmale</span>
+      </div>
+      <div class="modal-header-right">
+        <button type="button" id="resume-print-btn" class="btn-secondary" style="padding: 0.375rem 0.75rem; font-size: 0.75rem; background-color: #F1F5F9; border-color: transparent;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          <span>Print</span>
+        </button>
+        <a href="assets/Ganesh_Waghmale_Resume.pdf" target="_blank" rel="noopener noreferrer" id="resume-download-btn" class="btn-primary" style="padding: 0.375rem 1rem; font-size: 0.75rem; background-color: var(--accent-blue);">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          <span>Download PDF</span>
+        </a>
+        <button type="button" class="modal-icon-btn" data-close-dialog="resume-modal" aria-label="Close Resume">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="modal-content-compact resume-stack">
+      <!-- Header Identity -->
+      <div class="resume-head">
+        <div class="resume-head-row">
+          <div>
+            <h1 id="resume-title" style="font-size: 1.875rem; font-weight: 800; color: var(--text-heading); letter-spacing: -0.02em;">Ganesh Waghmale</h1>
+            <p style="font-size: 1rem; font-weight: 600; color: var(--accent-blue); margin-top: 0.15rem;">UI/UX Designer &amp; Product Designer · 4+ Years Experience</p>
+          </div>
+          <div class="resume-contact-col">
+            <span class="resume-contact-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span>ganesh.waghmale2@gmail.com</span>
             </span>
-            <h2 class="stitle fw-500 mt-3 aos-init aos-animate" data-aos="fade-down" data-aos-duration="1500">
-               Resonance template is trusted
-               <span class="text-storkes d-block">
-                  by 10,00+ customers.
-               </span>
-            </h2>
-         </div>
-         <div class="swiper testimonial-wrapperv1 swiper-initialized swiper-horizontal swiper-backface-hidden">
-            <div class="swiper-wrapper" id="swiper-wrapper-c437acd66a8faf11" aria-live="off"
-               style="transition-duration: 0ms; transform: translate3d(-4230px, 0px, 0px);">
-
-
-
-
-               <div class="swiper-slide swiper-slide-next" role="group" aria-label="3 / 4" data-swiper-slide-index="2"
-                  style="width: 1386px; margin-right: 24px;">
-                  <div class="testimonial-items-v1 cmn-shadow round8">
-                     <div class="testi-thumb d-flex align-items-center justify-content-between">
-                        <div class="thumb">
-                           <img src="assets/img/testimonial/client3.png" alt="img">
-                        </div>
-                        <div class="quote-arrow">
-                           <img src="assets/img/testimonial/quote.png" alt="img">
-                        </div>
-                     </div>
-                     <span class="testi-title">
-                        Instant Support
-                     </span>
-                     <p class="pra-clr fz-16">
-                        Nam libero cumque nihil impedit quo minus id quod maxime facere omnis voluptas assumenda an
-                        repellendus
-                        temporibus autem
-                     </p>
-                     <div class="d-flex flex-wrap align-items-center justify-content-between gap-3">
-                        <div class="cont">
-                           <span class="fw-500 fz-18 white d-block mb-1">
-                              Alica Walker
-                           </span>
-                           <span class="pra-clr">
-                              3D Artiest
-                           </span>
-                        </div>
-                        <div class="d-flex cmborder ratting-inner round100 align-items-center gap-1">
-                           <i class="bi bi-star-fill"></i>
-                           <i class="bi bi-star-fill"></i>
-                           <i class="bi bi-star-fill"></i>
-                           <i class="bi bi-star-fill"></i>
-                           <i class="bi bi-star-fill"></i>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-               <div class="swiper-slide" role="group" aria-label="4 / 4" data-swiper-slide-index="3"
-                  style="width: 1386px; margin-right: 24px;">
-                  <div class="testimonial-items-v1 cmn-shadow round8">
-                     <div class="testi-thumb d-flex align-items-center justify-content-between">
-                        <div class="thumb">
-                           <img src="assets/img/testimonial/client4.jpg" alt="img">
-                        </div>
-                        <div class="quote-arrow">
-                           <img src="assets/img/testimonial/quote.png" alt="img">
-                        </div>
-                     </div>
-                     <span class="testi-title">
-                        Design Quality
-                     </span>
-                     <p class="pra-clr fz-16">
-                        Nam libero cumque nihil impedit quo minus id quod maxime facere omnis voluptas assumenda an
-                        repellendus
-                        temporibus autem
-                     </p>
-                     <div class="d-flex flex-wrap align-items-center justify-content-between gap-3">
-                        <div class="cont">
-                           <span class="fw-500 fz-18 white d-block mb-1">
-                              Thomas Leio
-                           </span>
-                           <span class="pra-clr">
-                              UI/UX Designer
-                           </span>
-                        </div>
-                        <div class="d-flex cmborder ratting-inner round100 align-items-center gap-1">
-                           <i class="bi bi-star-fill"></i>
-                           <i class="bi bi-star-fill"></i>
-                           <i class="bi bi-star-fill"></i>
-                           <i class="bi bi-star-fill"></i>
-                           <i class="bi bi-star-fill"></i>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-               <div class="swiper-slide swiper-slide-prev" role="group" aria-label="1 / 4" data-swiper-slide-index="0"
-                  style="width: 1386px; margin-right: 24px;">
-                  <div class="testimonial-items-v1 cmn-shadow round8">
-                     <div class="testi-thumb d-flex align-items-center justify-content-between">
-                        <div class="thumb">
-                           <img src="assets/img/testimonial/client1.png" alt="img">
-                        </div>
-                        <div class="quote-arrow">
-                           <img src="assets/img/testimonial/quote.png" alt="img">
-                        </div>
-                     </div>
-                     <span class="testi-title">
-                        Design Quality
-                     </span>
-                     <p class="pra-clr fz-16">
-                        Nam libero cumque nihil impedit quo minus id quod maxime facere omnis voluptas assumenda an
-                        repellendus temporibus autem
-                     </p>
-                     <div class="d-flex flex-wrap align-items-center justify-content-between gap-3">
-                        <div class="cont">
-                           <span class="fw-500 fz-18 white d-block mb-1">
-                              Thomas Leio
-                           </span>
-                           <span class="pra-clr">
-                              UI/UX Designer
-                           </span>
-                        </div>
-                        <div class="d-flex cmborder ratting-inner round100 align-items-center gap-1">
-                           <i class="bi bi-star-fill"></i>
-                           <i class="bi bi-star-fill"></i>
-                           <i class="bi bi-star-fill"></i>
-                           <i class="bi bi-star-fill"></i>
-                           <i class="bi bi-star-fill"></i>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-               <div class="swiper-slide swiper-slide-active" role="group" aria-label="2 / 4" data-swiper-slide-index="1"
-                  style="width: 1386px; margin-right: 24px;">
-                  <div class="testimonial-items-v1 cmn-shadow round8">
-                     <div class="testi-thumb d-flex align-items-center justify-content-between">
-                        <div class="thumb">
-                           <img src="assets/img/testimonial/client2.png" alt="img">
-                        </div>
-                        <div class="quote-arrow">
-                           <img src="assets/img/testimonial/quote.png" alt="img">
-                        </div>
-                     </div>
-                     <span class="testi-title">
-                        Clean Code
-                     </span>
-                     <p class="pra-clr fz-16">
-                        Nam libero cumque nihil impedit quo minus id quod maxime facere omnis voluptas assumenda an
-                        repellendus
-                        temporibus autem
-                     </p>
-                     <div class="d-flex flex-wrap align-items-center justify-content-between gap-3">
-                        <div class="cont">
-                           <span class="fw-500 fz-18 white d-block mb-1">
-                              Nicolas Jon
-                           </span>
-                           <span class="pra-clr">
-                              Web Designer
-                           </span>
-                        </div>
-                        <div class="d-flex cmborder ratting-inner round100 align-items-center gap-1">
-                           <i class="bi bi-star-fill"></i>
-                           <i class="bi bi-star-fill"></i>
-                           <i class="bi bi-star-fill"></i>
-                           <i class="bi bi-star-fill"></i>
-                           <i class="bi bi-star-fill"></i>
-                        </div>
-                     </div>
-                  </div>
-               </div>
-            </div>
-            <div class="d-center">
-               <div
-                  class="d-inline-flex justify-content-center text-center m-auto align-items-center gap-xxl-4 gap-3 pt-60">
-                  <div class="mcustom__next2" tabindex="0" role="button" aria-label="Next slide"
-                     aria-controls="swiper-wrapper-c437acd66a8faf11">
-                     <img src="assets/img/blog/left-arrow.png" alt="">
-                  </div>
-                  <div class="swiper-pagination-cus pra-clr swiper-pagination-fraction swiper-pagination-horizontal">
-                     <span class="swiper-pagination-current">2</span> / <span class="swiper-pagination-total">4</span>
-                  </div>
-                  <div class="mcustom__prev2" tabindex="0" role="button" aria-label="Previous slide"
-                     aria-controls="swiper-wrapper-c437acd66a8faf11">
-                     <img src="assets/img/blog/right-arrow.png" alt="">
-                  </div>
-               </div>
-            </div>
-            <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span>
-         </div>
+            <span class="resume-contact-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>+91 83081 49010</span>
+            </span>
+            <span class="resume-contact-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Pune / Mumbai, India (Open to Remote Worldwide)</span>
+            </span>
+            <span class="resume-contact-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.64a1.62 1.62 0 1 0 0 3.24 1.62 1.62 0 0 0 0-3.24Z"/></svg>
+              <span>linkedin.com/in/ganesh-waghmale</span>
+            </span>
+          </div>
+        </div>
+        <p style="font-size: 0.875rem; color: var(--text-secondary); line-height: 1.6; margin-top: 1rem;">
+          UI/UX Designer with 4+ years of experience crafting user-centered digital products for web and mobile. Proven track record of designing high-adoption mobility and fintech platforms (Jio EV, Jio Finance) and healthcare experiences (Healthpole), improving task completion by 20–30% and scaling to 100K+ downloads.
+        </p>
       </div>
-   </section>
-   <!--<< testimonial >>-->
 
-   <!--<< blog >>-->
-   <!-- <section class="blog-section check-box-style mb-common pt-100 pb-100" id="blogs">
-      <div class="container">
-         <div class="cus__mb60  d-md-flex d-grid align-items-center justify-content-between gap-3">
-            <div class="section-title">
-               <span class="section-sub aos-init" data-aos="fade-down" data-aos-duration="1000">
-                  Latest News
-               </span>
-               <h2 class="stitle fw-500 mt-3 aos-init" data-aos="fade-down" data-aos-duration="1500">
-                  Crafting Engaging &amp;
-                  <span class="text-storkes d-block">
-                     Grabbing Blog
-                  </span>
-               </h2>
-            </div>
-            <div class="blog-hoverbox">
-               <a href="blog.html" class="hover-circle cmborder wow fadeInUp" data-wow-duration="1.6s"
-                  style="visibility: hidden; animation-duration: 1.6s; animation-name: none;">
-                  <span class="box">
-                     <i class="bi bi-arrow-up-right"></i>
-                     <span class="textmore">
-                        See All Blogs
-                     </span>
-                  </span>
-               </a>
-            </div>
-         </div>
-         <div class="row g-4 justify-content-between">
-            <div class="col-xl-4 col-lg-3">
-               <p class="blog-single-pragraph">
-                  Get the latest insights and
-                  our thoughts on eveything
-                  digiral
-               </p>
-            </div>
-            <div class="col-xl-8 col-lg-9">
-               <div class="service__uniquewrap">
-                  <div class="service__unique__item pb-30 pt-30 aos-init" data-aos="fade-up" data-aos-duration="1000">
-                     <div class="left__service">
-                        <div class="serial__adjust">
-                           <div class="cont">
-                              <div class="date-inner d-flex align-items-center gap-2">
-                                 <span class="fw-500 pra-clr">
-                                    UI Design
-                                 </span>
-                                 <span class="pra-dot">
-
-                                 </span>
-                                 <span class="fw-500 pra-clr">
-                                    25 March, 2024
-                                 </span>
-                              </div>
-                              <h3>
-                                 <a href="blog-details.html">
-                                    Creative strategy and
-                                    execution
-                                 </a>
-                              </h3>
-                              <a href="blog-details.html" class="read-arrow d-flex align-items-center">
-                                 Read the story
-                                 <img src="assets/img/blog/right-arrow.png" alt="img">
-                              </a>
-                           </div>
-                        </div>
-                        <a href="blog-details.html" class="opa__thumb">
-                           <img src="assets/img/blog/blog-chain1.png" alt="img-opa">
-                        </a>
-                     </div>
-                  </div>
-                  <div class="service__unique__item pb-30 pt-30 aos-init" data-aos="fade-up" data-aos-duration="1000">
-                     <div class="left__service">
-                        <div class="serial__adjust">
-                           <div class="cont">
-                              <div class="date-inner d-flex align-items-center gap-2">
-                                 <span class="fw-500 pra-clr">
-                                    UI Design
-                                 </span>
-                                 <span class="pra-dot">
-
-                                 </span>
-                                 <span class="fw-500 pra-clr">
-                                    25 March, 2024
-                                 </span>
-                              </div>
-                              <h3>
-                                 <a href="blog-details.html">
-                                    The art of typography
-                                    in web design.
-                                 </a>
-                              </h3>
-                              <a href="blog-details.html" class="read-arrow d-flex align-items-center">
-                                 Read the story
-                                 <img src="assets/img/blog/right-arrow.png" alt="img">
-                              </a>
-                           </div>
-                        </div>
-                        <a href="blog-details.html" class="opa__thumb">
-                           <img src="assets/img/blog/blog-client2.png" alt="img-opa">
-                        </a>
-                     </div>
-                  </div>
-                  <div class="service__unique__item pb-30 pt-30 aos-init" data-aos="fade-up" data-aos-duration="1000">
-                     <div class="left__service">
-                        <div class="serial__adjust">
-                           <div class="cont">
-                              <div class="date-inner d-flex align-items-center gap-2">
-                                 <span class="fw-500 pra-clr">
-                                    UI Design
-                                 </span>
-                                 <span class="pra-dot">
-
-                                 </span>
-                                 <span class="fw-500 pra-clr">
-                                    25 March, 2024
-                                 </span>
-                              </div>
-                              <h3>
-                                 <a href="blog-details.html">
-                                    The impact of color
-                                    psychology in design.
-                                 </a>
-                              </h3>
-                              <a href="blog-details.html" class="read-arrow d-flex align-items-center">
-                                 Read the story
-                                 <img src="assets/img/blog/right-arrow.png" alt="img">
-                              </a>
-                           </div>
-                        </div>
-                        <a href="blog-details.html" class="opa__thumb">
-                           <img src="assets/img/blog/blog-client3.png" alt="img-opa">
-                        </a>
-                     </div>
-                  </div>
-               </div>
-            </div>
-         </div>
+      <!-- Key Achievements Grid -->
+      <div class="cs-metrics-grid" style="margin-top: 0; background-color: var(--bg-subtle);">
+        <div>
+          <span style="font-size: 1.25rem; font-weight: 700; color: var(--text-heading); display: block;">4+</span>
+          <span style="font-size: 0.75rem; color: var(--text-muted); font-weight: 500;">Years Experience</span>
+        </div>
+        <div>
+          <span style="font-size: 1.25rem; font-weight: 700; color: var(--text-heading); display: block;">100K+</span>
+          <span style="font-size: 0.75rem; color: var(--text-muted); font-weight: 500;">App Downloads</span>
+        </div>
+        <div>
+          <span style="font-size: 1.25rem; font-weight: 700; color: var(--text-heading); display: block;">20–30%</span>
+          <span style="font-size: 0.75rem; color: var(--text-muted); font-weight: 500;">Improved Task Efficiency</span>
+        </div>
       </div>
-   </section> -->
-   <!--<< blog >>-->
 
-   <!--<<  Footer >>-->
-   <div class="footer-section check-box-style pt-100" id="conts">
-      <div class="container p-0">
-         <div class="talk-text text-center aos-init" data-aos="zoom-in" data-aos-duration="1400">
-            LET’S
-            TALK
-         </div>
-         <a href="#" class="infomail d-center cmborder round100">
-            ganesh.waghmale2@gmail.com
-         </a>
-         <div class="footer-topping-wrap check-box-style round30">
-            <div class="row justify-content-between">
-               <div class="col-xl-4 col-lg-6">
-                  <div class="contact-left">
-                     <p class="pra-clr fz16 pragraph-one">
-                        Great! We're excited to hear from you and
-                        let's start something special together. call
-                        us for any inquiry.
-                     </p>
-                     <div class="contact-infos">
-                        <a href="#">
-                           Pune, Maharashtra, India
-                        </a>
-                        <a href="#">
-                           +91 83081 49010
-                        </a>
-                        <a href="#">
-                           ganesh.waghmale2@gmail.com
-                        </a>
-                     </div>
-                     <div class="footer-social">
-                        <a href="https://dribbble.com/Ganesh_Waghmale"
-                           class="fsocial d-inline-flex align-items-center justify-content-center">
-                           Dribbble
-                        </a>
-                        <a href="#0" class="fsocial d-inline-flex align-items-center justify-content-center">
-                           Twitter
-                        </a>
-                        <a href="#0" class="fsocial d-inline-flex align-items-center justify-content-center">
-                           Behance
-                        </a>
-                        <a href="#0" class="fsocial d-inline-flex align-items-center justify-content-center">
-                           Dribble
-                        </a>
-                     </div>
-                  </div>
-               </div>
-               <div class="col-xl-7 col-lg-6">
-                  <form action="#" class="cmn-contact-form row g-4">
-                     <div class="col-lg-6">
-                        <input type="text" placeholder="Name">
-                     </div>
-                     <div class="col-lg-6">
-                        <input type="email" placeholder="Email">
-                     </div>
-                     <div class="col-lg-12">
-                        <input type="text" placeholder="Subject">
-                     </div>
-                     <div class="col-lg-12">
-                        <textarea name="message" rows="5" placeholder="Message"></textarea>
-                     </div>
-                     <div class="col-lg-12">
-                        <div class="btns">
-                           <button type="submit" class="cmn-btn">
-                              Send Message
-                           </button>
-                        </div>
-                     </div>
-                  </form>
-               </div>
+      <!-- Professional Experience -->
+      <div>
+        <h2 class="eyebrow" style="color: var(--text-subtle); margin-bottom: 1rem;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          <span>Professional Experience</span>
+        </h2>
+
+        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+          <div class="resume-exp-item">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem; margin-bottom: 0.25rem;">
+              <h3 style="font-size: 1rem; font-weight: 700; color: var(--text-heading);">UX Designer · <span style="color: var(--accent-blue);">TALKD</span></h3>
+              <span style="font-family: var(--font-mono); font-size: 0.75rem; font-weight: 500; color: var(--text-muted);">February 2024 – Present</span>
             </div>
-         </div>
-         <div class="footer-bottom">
-            <div class="copyright">
-               <p class="pra-clr">
-                  © 2026. All rights reserved <a href="index.html" class="pwhite">Disum.</a>
-               </p>
-               <a href="#bn" class="scroll-toptext">
-                  Back To Home
-               </a>
-               <ul class="terms">
-                  <li>
-                     <a href="#">
-                        Terms &amp; Condition
-                     </a>
-                  </li>
-                  <li>
-                     <a href="#">
-                        Privacy Policy
-                     </a>
-                  </li>
-               </ul>
+            <p style="font-size: 0.75rem; color: var(--text-secondary); font-weight: 500; font-style: italic; margin-bottom: 0.5rem;">
+              Leading end-to-end UX for enterprise clients and product innovations, translating complex domain requirements into intuitive web and mobile solutions.
+            </p>
+            <ul class="cs-bullet-list">
+              <li class="cs-bullet-item"><span class="cs-dot" style="background-color: var(--text-subtle);"></span><span>Conducting user research, usability testing, and heuristic evaluations for client product initiatives.</span></li>
+              <li class="cs-bullet-item"><span class="cs-dot" style="background-color: var(--text-subtle);"></span><span>Creating design systems, component libraries, and interactive high-fidelity prototypes in Figma.</span></li>
+              <li class="cs-bullet-item"><span class="cs-dot" style="background-color: var(--text-subtle);"></span><span>Partnering with product managers and engineering squads to ensure high design fidelity during implementation.</span></li>
+              <li class="cs-bullet-item"><span class="cs-dot" style="background-color: var(--text-subtle);"></span><span>Facilitating design thinking workshops and aligning cross-functional stakeholders on UX priorities.</span></li>
+            </ul>
+          </div>
+
+          <div class="resume-exp-item">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem; margin-bottom: 0.25rem;">
+              <h3 style="font-size: 1rem; font-weight: 700; color: var(--text-heading);">UI/UX Designer · <span style="color: var(--accent-blue);">Healthpole</span></h3>
+              <span style="font-family: var(--font-mono); font-size: 0.75rem; font-weight: 500; color: var(--text-muted);">December 2021 – January 2024</span>
             </div>
-         </div>
+            <p style="font-size: 0.75rem; color: var(--text-secondary); font-weight: 500; font-style: italic; margin-bottom: 0.5rem;">
+              Owned product design across mobile and responsive web platforms, focusing on teleconsultation, patient health tracking, and WCAG accessibility standards.
+            </p>
+            <ul class="cs-bullet-list">
+              <li class="cs-bullet-item"><span class="cs-dot" style="background-color: var(--text-subtle);"></span><span>Spearheaded user research, patient interview cycles, and iterative wireframing for the core mobile app.</span></li>
+              <li class="cs-bullet-item"><span class="cs-dot" style="background-color: var(--text-subtle);"></span><span>Built and maintained the multi-platform UI design system, ensuring consistent patterns across iOS and Android.</span></li>
+              <li class="cs-bullet-item"><span class="cs-dot" style="background-color: var(--text-subtle);"></span><span>Collaborated with clinical advisors to translate medical compliance rules into simple, anxiety-free patient flows.</span></li>
+              <li class="cs-bullet-item"><span class="cs-dot" style="background-color: var(--text-subtle);"></span><span>Reduced onboarding drop-offs and improved customer satisfaction scores through usability validation.</span></li>
+            </ul>
+          </div>
+
+          <div class="resume-exp-item">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem; margin-bottom: 0.25rem;">
+              <h3 style="font-size: 1rem; font-weight: 700; color: var(--text-heading);">Graphics Designer · <span style="color: var(--accent-blue);">Prime Focus</span></h3>
+              <span style="font-family: var(--font-mono); font-size: 0.75rem; font-weight: 500; color: var(--text-muted);">November 2017 – August 2019</span>
+            </div>
+            <p style="font-size: 0.75rem; color: var(--text-secondary); font-weight: 500; font-style: italic; margin-bottom: 0.5rem;">
+              Crafted high-impact visual design assets, branding guidelines, typography layouts, and digital illustrations for media and commercial productions.
+            </p>
+            <ul class="cs-bullet-list">
+              <li class="cs-bullet-item"><span class="cs-dot" style="background-color: var(--text-subtle);"></span><span>Designed visual graphics, marketing creatives, and typography layouts for digital campaigns.</span></li>
+              <li class="cs-bullet-item"><span class="cs-dot" style="background-color: var(--text-subtle);"></span><span>Created brand visual guidelines, color hierarchies, and vector illustrations.</span></li>
+              <li class="cs-bullet-item"><span class="cs-dot" style="background-color: var(--text-subtle);"></span><span>Honed foundational mastery of layout composition, color theory, typography, and visual hierarchy.</span></li>
+              <li class="cs-bullet-item"><span class="cs-dot" style="background-color: var(--text-subtle);"></span><span>Worked in fast-paced production pipelines delivering high-quality assets under tight deadlines.</span></li>
+            </ul>
+          </div>
+        </div>
       </div>
-   </div>
-   <!--<<  Footer >>-->
 
-
-
-
-   <!--<< Jquery Latest >>-->
-   <script src="assets/js/jquery-3.7.0.min.js"></script>
-   <!--<< Viewport Js >>-->
-   <script src="assets/js/viewport.jquery.js"></script>
-   <!--<< Bootstrap Js >>-->
-   <script src="assets/js/bootstrap.min.js"></script>
-   <!--<< Aos animation Js >>-->
-   <script src="assets/js/aos.js"></script>
-   <!--<< Nice Select Js >>-->
-   <script src="assets/js/jquery.nice-select.min.js"></script>
-   <!--<< Swiper Slide Js >>-->
-   <script src="assets/js/swiper-bundle.min.js"></script>
-   <!--<< Swiper Bundle Js >>-->
-   <script src="assets/js/jquery.magnific-popup.min.js"></script>
-   <!--<< magnific popup Js >>-->
-   <script src="assets/js/odometer.min.js"></script>
-   <!--<< Odometer js Js >>-->
-   <script src="assets/js/wow.min.js"></script>
-   <!--<< Wow Animation js >>-->
-   <script src="assets/js/main.js"></script>
-   <!--<< Main.js >>-->
-   <script>(function () { function c() { var b = a.contentDocument || a.contentWindow.document; if (b) { var d = b.createElement('script'); d.innerHTML = "window.__CF$cv$params={r:'9c8a3694ea0cfde6',t:'MTc3MDIwODU4Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);"; b.getElementsByTagName('head')[0].appendChild(d) } } if (document.body) { var a = document.createElement('iframe'); a.height = 1; a.width = 1; a.style.position = 'absolute'; a.style.top = 0; a.style.left = 0; a.style.border = 'none'; a.style.visibility = 'hidden'; document.body.appendChild(a); if ('loading' !== document.readyState) c(); else if (window.addEventListener) document.addEventListener('DOMContentLoaded', c); else { var e = document.onreadystatechange || function () { }; document.onreadystatechange = function (b) { e(b); 'loading' !== document.readyState && (document.onreadystatechange = e, c()) } } } })();</script>
-   <iframe height="1" width="1"
-      style="position: absolute; top: 0px; left: 0px; border: none; visibility: hidden;"></iframe>
-   <script defer=""
-      src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015"
-      integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ=="
-      data-cf-beacon="{&quot;rayId&quot;:&quot;9c8a3694ea0cfde6&quot;,&quot;version&quot;:&quot;2025.9.1&quot;,&quot;r&quot;:1,&quot;token&quot;:&quot;293d15df135d4e5795c6b18e57e1eb0a&quot;,&quot;serverTiming&quot;:{&quot;name&quot;:{&quot;cfExtPri&quot;:true,&quot;cfEdge&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfL4&quot;:true,&quot;cfSpeedBrain&quot;:true,&quot;cfCacheStatus&quot;:true}}}"
-      crossorigin="anonymous"></script>
-
-
-
-   <!-- Project Modal -->
-   <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
-      <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
-         <div class="modal-content" style="background: transparent; border: none;">
-            <div class="modal-header border-0 p-0">
-               <button type="button" class="btn-close btn-close-white position-absolute end-0 top-0 m-3"
-                  style="z-index: 1056; background-color: white; opacity: 1;" data-bs-dismiss="modal"
-                  aria-label="Close"></button>
-            </div>
-            <div class="modal-body p-0 text-center">
-               <img src="" id="projectImage" class="img-fluid" alt="Project Image" style="width: 100%; height: auto;">
-            </div>
-         </div>
+      <!-- Core Skills & Tools -->
+      <div>
+        <h2 class="eyebrow" style="color: var(--text-subtle); margin-bottom: 0.75rem;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+          <span>Core Skills &amp; Tools</span>
+        </h2>
+        <div class="cs-grid-3" style="font-size: 0.75rem;">
+          <div class="cs-soft-box" style="padding: 0.875rem;">
+            <span style="font-weight: 700; color: var(--text-heading); display: block; margin-bottom: 0.25rem;">UX &amp; Product Design</span>
+            <p style="color: var(--text-secondary);">User Research, Info Architecture, Wireframing, Usability Testing, Interaction Flows</p>
+          </div>
+          <div class="cs-soft-box" style="padding: 0.875rem;">
+            <span style="font-weight: 700; color: var(--text-heading); display: block; margin-bottom: 0.25rem;">UI Design</span>
+            <p style="color: var(--text-secondary);">Design Systems, Visual Design, WCAG Accessibility, Mobile &amp; Responsive UI, Prototyping</p>
+          </div>
+          <div class="cs-soft-box" style="padding: 0.875rem;">
+            <span style="font-weight: 700; color: var(--text-heading); display: block; margin-bottom: 0.25rem;">Tools</span>
+            <p style="color: var(--text-secondary);">Figma, Adobe XD, Photoshop, Illustrator, AI Workflow Tools</p>
+          </div>
+        </div>
       </div>
-   </div>
 
-   <script>
-      document.addEventListener('DOMContentLoaded', function () {
-         var projectModal = document.getElementById('projectModal');
-         projectModal.addEventListener('show.bs.modal', function (event) {
-            var button = event.relatedTarget;
-            var imageUrl = button.getAttribute('data-image');
-            var modalImage = projectModal.querySelector('#projectImage');
-            modalImage.src = imageUrl;
-         });
-      });
-   </script>
+      <!-- Education & Certifications -->
+      <div class="cs-divider-top">
+        <h2 class="eyebrow" style="color: var(--text-subtle); margin-bottom: 0.5rem;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          <span>Education &amp; Certifications</span>
+        </h2>
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; font-size: 0.75rem; color: var(--text-secondary);">
+          <span style="font-weight: 700; color: var(--text-heading);">Bachelor's Degree in Visual Communication / Digital Design</span>
+          <span style="font-family: var(--font-mono); color: var(--text-muted);">Pune University</span>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ========================================================================
+       MODAL 03: ABOUT PHILOSOPHY
+       ======================================================================== -->
+  <dialog id="about-modal" class="portfolio-dialog dialog-sm" closedby="any" aria-labelledby="about-modal-title">
+    <div class="modal-header">
+      <span class="eyebrow">About Ganesh Waghmale</span>
+      <button type="button" class="modal-icon-btn" data-close-dialog="about-modal" aria-label="Close Modal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <div class="modal-content-compact" style="display: flex; flex-direction: column; gap: 1.5rem;">
+      <div style="display: flex; align-items: center; gap: 1rem;">
+        <img src="/assets/portrait_ganesh-BoY8aoem.webp" alt="Ganesh Waghmale" width="64" height="64" loading="lazy" decoding="async" style="width: 4rem; height: 4rem; border-radius: var(--radius-lg); object-fit: cover; border: 1px solid var(--border-light); box-shadow: var(--shadow-2xs);" />
+        <div>
+          <h2 id="about-modal-title" style="font-size: 1.5rem; font-weight: 700; color: var(--text-heading);">Ganesh Waghmale</h2>
+          <p style="font-size: 0.875rem; font-weight: 600; color: var(--accent-blue);">UI/UX Designer · Product Thinker · Problem Solver</p>
+        </div>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 1rem; color: #334155; line-height: 1.65; font-size: 0.9375rem;">
+        <p>
+          Hi, I’m Ganesh Waghmale. For over 4 years, I’ve dedicated myself to the craft of digital product design — bridging the gap between how people think and how complex software operates.
+        </p>
+        <p>
+          Over the past 4+ years, I have worked across fast-growing consumer apps, mobility platforms, fintech solutions, and healthcare applications. My methodology starts with empathy — listening deeply to users to discover root friction points rather than treating superficial symptoms.
+        </p>
+        <p>
+          I believe great design is not just how something looks, but fundamentally how it works and how effortlessly users achieve their goals. I partner closely with product managers, developers, and stakeholders to deliver measurable business results through clean, accessible design systems.
+        </p>
+      </div>
+
+      <div class="cs-divider-top">
+        <h3 class="eyebrow" style="color: var(--text-subtle); margin-bottom: 1rem;">Core Design Tenets</h3>
+        <div style="display: flex; flex-direction: column; gap: 0.75rem;">
+          <div class="cs-soft-box" style="padding: 1rem; display: flex; align-items: flex-start; gap: 0.75rem;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" style="flex-shrink: 0; margin-top: 2px;" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+            <div>
+              <h4 style="font-size: 0.875rem; font-weight: 700; color: var(--text-heading);">User-Centered Thinking</h4>
+              <p style="font-size: 0.75rem; color: var(--text-secondary); margin-top: 0.15rem;">Designing for real people and real problems through continuous qualitative and quantitative feedback.</p>
+            </div>
+          </div>
+
+          <div class="cs-soft-box" style="padding: 1rem; display: flex; align-items: flex-start; gap: 0.75rem;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" style="flex-shrink: 0; margin-top: 2px;" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+            <div>
+              <h4 style="font-size: 0.875rem; font-weight: 700; color: var(--text-heading);">End-to-End Ownership</h4>
+              <p style="font-size: 0.75rem; color: var(--text-secondary); margin-top: 0.15rem;">From early ambiguous research, problem definition, and wireframing all the way to final pixel-perfect UI and design system maintenance.</p>
+            </div>
+          </div>
+
+          <div class="cs-soft-box" style="padding: 1rem; display: flex; align-items: flex-start; gap: 0.75rem;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" style="flex-shrink: 0; margin-top: 2px;" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+            <div>
+              <h4 style="font-size: 0.875rem; font-weight: 700; color: var(--text-heading);">Cross-Functional Collaboration</h4>
+              <p style="font-size: 0.75rem; color: var(--text-secondary); margin-top: 0.15rem;">Working closely with product managers, frontend engineers, and QA to ensure seamless design handoff and implementation fidelity.</p>
+            </div>
+          </div>
+
+          <div class="cs-soft-box" style="padding: 1rem; display: flex; align-items: flex-start; gap: 0.75rem;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" style="flex-shrink: 0; margin-top: 2px;" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+            <div>
+              <h4 style="font-size: 0.875rem; font-weight: 700; color: var(--text-heading);">Continuous Learning</h4>
+              <p style="font-size: 0.75rem; color: var(--text-secondary); margin-top: 0.15rem;">Always exploring emerging design patterns, accessibility standards, AI-accelerated workflows, and design systems.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cs-divider-top" style="display: flex; align-items: center; justify-content: space-between; gap: 1rem;">
+        <button type="button" id="about-connect-cta" class="btn-primary">
+          <span>Get in Touch with Ganesh</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+        <button type="button" class="modal-back-btn" data-close-dialog="about-modal">Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ========================================================================
+       MODAL 04: QUICK CONNECT
+       ======================================================================== -->
+  <dialog id="connect-modal" class="portfolio-dialog dialog-xs" closedby="any" aria-labelledby="connect-modal-title">
+    <div class="modal-content-compact">
+      <div style="display: flex; align-items: center; justify-content: space-between; padding-bottom: 1rem; border-bottom: 1px solid var(--border-subtle); margin-bottom: 1.5rem;">
+        <div style="display: flex; align-items: center; gap: 0.5rem;">
+          <span class="pulse-dot-wrap" aria-hidden="true">
+            <span class="pulse-dot-ring"></span>
+            <span class="pulse-dot-core"></span>
+          </span>
+          <span class="eyebrow" style="color: #334155;">Let's Connect</span>
+        </div>
+        <button type="button" class="modal-icon-btn" data-close-dialog="connect-modal" aria-label="Close Connect Modal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <h2 id="connect-modal-title" style="font-size: 1.375rem; font-weight: 700; color: var(--text-heading);">Start a Conversation with Ganesh</h2>
+      <p style="font-size: 0.875rem; color: var(--text-secondary); margin-top: 0.25rem; margin-bottom: 1.5rem;">
+        Open to full-time UI/UX design opportunities, freelance collaborations, and product consultations.
+      </p>
+
+      <!-- 1-Click Copy Email & Mobile -->
+      <div class="connect-email-box">
+        <div style="display: flex; align-items: center; gap: 0.625rem; min-width: 0;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" style="flex-shrink: 0;" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span id="connect-email-text" style="font-family: var(--font-mono); font-size: 0.75rem; font-weight: 600; color: #1E293B; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">ganesh.waghmale2@gmail.com</span>
+        </div>
+        <button type="button" class="connect-copy-btn copy-email-btn" data-copy-target="connect-email-text" data-default-label="Copy">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          <span class="copy-btn-label">Copy</span>
+        </button>
+        <span class="visually-hidden" role="status" aria-live="polite" data-copy-status="connect-email-text"></span>
+      </div>
+
+      <div class="connect-email-box" style="margin-top: -0.75rem;">
+        <div style="display: flex; align-items: center; gap: 0.625rem; min-width: 0;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" style="flex-shrink: 0;" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span id="connect-phone-text" style="font-family: var(--font-mono); font-size: 0.75rem; font-weight: 600; color: #1E293B; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">+91 83081 49010</span>
+        </div>
+        <button type="button" class="connect-copy-btn copy-email-btn" data-copy-target="connect-phone-text" data-default-label="Copy">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          <span class="copy-btn-label">Copy</span>
+        </button>
+        <span class="visually-hidden" role="status" aria-live="polite" data-copy-status="connect-phone-text"></span>
+      </div>
+
+      <form id="connect-form" novalidate class="form-stack">
+        <div>
+          <label for="conn-name" class="form-label">Your Name</label>
+          <input
+            type="text"
+            id="conn-name"
+            name="name"
+            class="form-input"
+            placeholder="e.g. David Miller"
+            autocomplete="name"
+            required
+            autofocus
+            data-error="conn-name-error"
+          />
+          <div id="conn-name-error" class="error-msg">Error: Please enter your name.</div>
+        </div>
+
+        <div>
+          <label for="conn-email" class="form-label">Email Address</label>
+          <input
+            type="email"
+            id="conn-email"
+            name="email"
+            class="form-input"
+            placeholder="e.g. david@agency.com"
+            autocomplete="email"
+            inputmode="email"
+            required
+            data-error="conn-email-error"
+          />
+          <div id="conn-email-error" class="error-msg">Error: Please enter a valid email address.</div>
+        </div>
+
+        <div>
+          <label for="conn-message" class="form-label">Message</label>
+          <textarea
+            id="conn-message"
+            name="message"
+            rows="3"
+            class="form-textarea"
+            placeholder="Tell Ganesh about the role, project scope, or timeline..."
+            required
+            data-error="conn-message-error"
+          ></textarea>
+          <div id="conn-message-error" class="error-msg">Error: Please enter a brief message.</div>
+        </div>
+
+        <button type="submit" id="conn-submit-btn" class="btn-primary" style="width: 100%; border-radius: var(--radius-md); padding-block: 0.75rem;">
+          <span id="conn-submit-label">Send Direct Note</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+        </button>
+      </form>
+
+      <div style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-subtle); display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 500; color: var(--text-muted);">
+        <a href="https://www.linkedin.com/in/ganesh-waghmale" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 0.375rem;">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.64a1.62 1.62 0 1 0 0 3.24 1.62 1.62 0 0 0 0-3.24Z"/></svg>
+          <span>Connect on LinkedIn</span>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
 </body>
-
 </html>
